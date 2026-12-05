@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="626" viewBox="0 0 880 626" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="627" viewBox="0 0 880 627" role="img" aria-labelledby="t d">
   <title id="t">Repository skyline</title>
-  <desc id="d">30 repositories as buildings, ranked by commits on the default branch. Building height is commit count, footprint is repo size, and a lit facade means pushed in the last 30 days. 12 occupied, 18 dormant. Tallest is o-o with 304 commits. Drawn as 4 streets of up to 8, ranked left to right then top to bottom. 11 are private and shown for activity only. 4 further repositories are listed in the table view rather than drawn.</desc>
+  <desc id="d">30 repositories as buildings, ranked by commits on the default branch. Building height is commit count, footprint is repo size, and a lit facade means pushed in the last 30 days. 12 occupied, 18 dormant. Tallest is o-o with 310 commits. Drawn as 4 streets of up to 8, ranked left to right then top to bottom. 11 are private and shown for activity only. 4 further repositories are listed in the table view rather than drawn.</desc>
   <style>
     @media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
     .win{animation:lamps 900ms ease-out}
@@ -36,552 +36,553 @@
     .w28{animation-duration:2300ms}
     .w29{animation-duration:2360ms}
   </style>
-  <rect x="0" y="0" width="880" height="626" rx="8" fill="#0D1117"/>
+  <rect x="0" y="0" width="880" height="627" rx="8" fill="#0D1117"/>
   <path d="M0 8a8 8 0 0 1 8-8h864a8 8 0 0 1 8 8v22H0Z" fill="#161B22"/>
   <line x1="0" y1="30" x2="880" y2="30" stroke="#21262D" stroke-width="1"/>
   <circle cx="16" cy="15" r="4" fill="#FF5F57" opacity="0.85"/>
   <circle cx="32" cy="15" r="4" fill="#FEBC2E" opacity="0.85"/>
   <circle cx="48" cy="15" r="4" fill="#28C840" opacity="0.85"/>
   <text x="72" y="19.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="400" fill="#6E7681">~/city  ·  top 30 of 34 repos by commits</text>
-  <polygon points="20,186 36,178 822.3472340388329,178 822.3472340388329,186" fill="#161B22"/>
-  <rect x="20" y="186" width="802.3472340388329" height="9" rx="0" fill="#161B22"/>
-  <line x1="20" y1="186" x2="822.3472340388329" y2="186" stroke="#30363D" stroke-width="1"/>
+  <polygon points="20,186 36,178 820.6563387696588,178 820.6563387696588,186" fill="#161B22"/>
+  <rect x="20" y="186" width="800.6563387696588" height="9" rx="0" fill="#161B22"/>
+  <line x1="20" y1="186" x2="820.6563387696588" y2="186" stroke="#30363D" stroke-width="1"/>
   <g>
-    <title>#1  o-o — 304 commits on the default branch · 194.0 kB · 0 stars · pushed 2 Dec 2026 (occupied) · private</title>
-  <polygon points="67.43787032722119,186 67.43787032722119,66 83.43787032722119,58 83.43787032722119,178" fill="#116329"/>
-  <polygon points="20,66 67.43787032722119,66 83.43787032722119,58 36,58" fill="#3FB950"/>
-  <polygon points="20,186 67.43787032722119,186 67.43787032722119,66 20,66" fill="#1A7F37"/>
+    <title>#1  o-o — 310 commits on the default branch · 211.0 kB · 0 stars · pushed 5 Dec 2026 (occupied) · private</title>
+  <polygon points="67.49862452458021,186 67.49862452458021,66 83.49862452458021,58 83.49862452458021,178" fill="#116329"/>
+  <polygon points="20,66 67.49862452458021,66 83.49862452458021,58 36,58" fill="#3FB950"/>
+  <polygon points="20,186 67.49862452458021,186 67.49862452458021,66 20,66" fill="#1A7F37"/>
     <g class="win w0">
-  <rect x="31.718935163610592" y="75" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="41.718935163610595" y="75" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="51.718935163610595" y="75" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="31.718935163610592" y="88" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="41.718935163610595" y="88" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="51.718935163610595" y="88" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="31.718935163610592" y="101" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="41.718935163610595" y="101" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="51.718935163610595" y="101" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="31.718935163610592" y="114" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="41.718935163610595" y="114" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="51.718935163610595" y="114" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="31.718935163610592" y="127" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="41.718935163610595" y="127" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="51.718935163610595" y="127" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="31.718935163610592" y="140" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="41.718935163610595" y="140" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="51.718935163610595" y="140" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="31.718935163610592" y="153" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="41.718935163610595" y="153" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="51.718935163610595" y="153" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="31.718935163610592" y="166" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="41.718935163610595" y="166" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="51.718935163610595" y="166" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="31.7493122622901" y="75" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="41.749312262290104" y="75" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="51.749312262290104" y="75" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="31.7493122622901" y="88" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="41.749312262290104" y="88" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="51.749312262290104" y="88" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="31.7493122622901" y="101" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="41.749312262290104" y="101" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="51.749312262290104" y="101" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="31.7493122622901" y="114" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="41.749312262290104" y="114" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="51.749312262290104" y="114" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="31.7493122622901" y="127" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="41.749312262290104" y="127" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="51.749312262290104" y="127" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="31.7493122622901" y="140" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="41.749312262290104" y="140" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="51.749312262290104" y="140" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="31.7493122622901" y="153" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="41.749312262290104" y="153" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="51.749312262290104" y="153" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="31.7493122622901" y="166" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="41.749312262290104" y="166" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="51.749312262290104" y="166" width="4" height="5" rx="1" fill="#7EE787"/>
     </g>
   </g>
-  <text x="20" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#1  o-o — 304 commits on the default branch · 194.0 kB · 0 stars · pushed 2 Dec 2026 (occupied) · private</title>o-o</text>
-  <text x="20" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#1  o-o — 304 commits on the default branch · 194.0 kB · 0 stars · pushed 2 Dec 2026 (occupied) · private</title>● 304 · private</text>
+  <text x="20" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#1  o-o — 310 commits on the default branch · 211.0 kB · 0 stars · pushed 5 Dec 2026 (occupied) · private</title>o-o</text>
+  <text x="20" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#1  o-o — 310 commits on the default branch · 211.0 kB · 0 stars · pushed 5 Dec 2026 (occupied) · private</title>● 310 · private</text>
   <g>
-    <title>#2  Kairo — 298 commits on the default branch · 82.5 MB · 1 star · pushed 28 Nov 2026 (occupied) · private</title>
-  <polygon points="201,186 201,68.09210526315789 217,60.09210526315789 217,178" fill="#116329"/>
-  <polygon points="125,68.09210526315789 201,68.09210526315789 217,60.09210526315789 141,60.09210526315789" fill="#3FB950"/>
-  <polygon points="125,186 201,186 201,68.09210526315789 125,68.09210526315789" fill="#1A7F37"/>
+    <title>#2  Kairo — 306 commits on the default branch · 82.6 MB · 1 star · pushed 5 Dec 2026 (occupied) · private</title>
+  <polygon points="201,186 201,67.36774193548388 217,59.36774193548388 217,178" fill="#116329"/>
+  <polygon points="125,67.36774193548388 201,67.36774193548388 217,59.36774193548388 141,59.36774193548388" fill="#3FB950"/>
+  <polygon points="125,186 201,186 201,67.36774193548388 125,67.36774193548388" fill="#1A7F37"/>
     <g class="win w1">
-  <rect x="136" y="77.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="146" y="77.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="156" y="77.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="166" y="77.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="176" y="77.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="186" y="77.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="136" y="90.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="146" y="90.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="156" y="90.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="166" y="90.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="176" y="90.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="186" y="90.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="136" y="103.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="146" y="103.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="156" y="103.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="166" y="103.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="176" y="103.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="186" y="103.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="136" y="116.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="146" y="116.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="156" y="116.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="166" y="116.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="176" y="116.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="186" y="116.09210526315789" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="136" y="129.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="146" y="129.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="156" y="129.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="166" y="129.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="176" y="129.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="186" y="129.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="136" y="142.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="146" y="142.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="156" y="142.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="166" y="142.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="176" y="142.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="186" y="142.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="136" y="155.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="146" y="155.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="156" y="155.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="166" y="155.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="176" y="155.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="186" y="155.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="136" y="168.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="146" y="168.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="156" y="168.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="166" y="168.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="176" y="168.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="186" y="168.0921052631579" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="136" y="76.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="146" y="76.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="156" y="76.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="166" y="76.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="176" y="76.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="186" y="76.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="136" y="89.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="146" y="89.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="156" y="89.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="166" y="89.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="176" y="89.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="186" y="89.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="136" y="102.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="146" y="102.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="156" y="102.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="166" y="102.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="176" y="102.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="186" y="102.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="136" y="115.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="146" y="115.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="156" y="115.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="166" y="115.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="176" y="115.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="186" y="115.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="136" y="128.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="146" y="128.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="156" y="128.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="166" y="128.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="176" y="128.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="186" y="128.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="136" y="141.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="146" y="141.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="156" y="141.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="166" y="141.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="176" y="141.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="186" y="141.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="136" y="154.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="146" y="154.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="156" y="154.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="166" y="154.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="176" y="154.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="186" y="154.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="136" y="167.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="146" y="167.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="156" y="167.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="166" y="167.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="176" y="167.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="186" y="167.36774193548388" width="4" height="5" rx="1" fill="#7EE787"/>
     </g>
   </g>
-  <polygon points="158.65,48.09210526315789 159.5481358655029,50.85592729575297 162.45422606518062,50.856037285658104 160.103214356899,52.56428323056281 161.00114100916988,55.32817324065768 158.65,53.62010526315789 156.29885899083013,55.32817324065768 157.196785643101,52.56428323056281 154.8457739348194,50.856037285658104 157.7518641344971,50.85592729575297" fill="#3FB950"/>
-  <text x="165.65" y="55.49210526315789" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#2  Kairo — 298 commits on the default branch · 82.5 MB · 1 star · pushed 28 Nov 2026 (occupied) · private</title>1</text>
-  <text x="125" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#2  Kairo — 298 commits on the default branch · 82.5 MB · 1 star · pushed 28 Nov 2026 (occupied) · private</title>Kairo</text>
-  <text x="125" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#2  Kairo — 298 commits on the default branch · 82.5 MB · 1 star · pushed 28 Nov 2026 (occupied) · private</title>● 298 · private</text>
+  <polygon points="158.65,47.36774193548388 159.5481358655029,50.13156396807896 162.45422606518062,50.13167395798409 160.103214356899,51.839919902888795 161.00114100916988,54.603809912983664 158.65,52.895741935483876 156.29885899083013,54.603809912983664 157.196785643101,51.839919902888795 154.8457739348194,50.13167395798409 157.7518641344971,50.13156396807896" fill="#3FB950"/>
+  <text x="165.65" y="54.767741935483876" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#2  Kairo — 306 commits on the default branch · 82.6 MB · 1 star · pushed 5 Dec 2026 (occupied) · private</title>1</text>
+  <text x="125" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#2  Kairo — 306 commits on the default branch · 82.6 MB · 1 star · pushed 5 Dec 2026 (occupied) · private</title>Kairo</text>
+  <text x="125" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#2  Kairo — 306 commits on the default branch · 82.6 MB · 1 star · pushed 5 Dec 2026 (occupied) · private</title>● 306 · private</text>
   <g>
     <title>#3  projectlearn-project-based-learning — 238 commits on the default branch · 14.1 MB · 0 stars · pushed 30 May 2026 (dormant)</title>
-  <polygon points="288.41031579922014,186 288.41031579922014,89.01315789473684 304.41031579922014,81.01315789473684 304.41031579922014,178" fill="#21262D"/>
-  <polygon points="230,89.01315789473684 288.41031579922014,89.01315789473684 304.41031579922014,81.01315789473684 246,81.01315789473684" fill="#484F58"/>
-  <polygon points="230,186 288.41031579922014,186 288.41031579922014,89.01315789473684 230,89.01315789473684" fill="#30363D"/>
+  <polygon points="288.4026813012061,186 288.4026813012061,90.61935483870968 304.4026813012061,82.61935483870968 304.4026813012061,178" fill="#21262D"/>
+  <polygon points="230,90.61935483870968 288.4026813012061,90.61935483870968 304.4026813012061,82.61935483870968 246,82.61935483870968" fill="#484F58"/>
+  <polygon points="230,186 288.4026813012061,186 288.4026813012061,90.61935483870968 230,90.61935483870968" fill="#30363D"/>
     <g class="win w2">
-  <rect x="242.20515789961007" y="98.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="252.20515789961007" y="98.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="262.2051578996101" y="98.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="272.2051578996101" y="98.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="242.20515789961007" y="111.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="252.20515789961007" y="111.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="262.2051578996101" y="111.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="272.2051578996101" y="111.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="242.20515789961007" y="124.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="252.20515789961007" y="124.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="262.2051578996101" y="124.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="272.2051578996101" y="124.01315789473684" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="242.20515789961007" y="137.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="252.20515789961007" y="137.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="262.2051578996101" y="137.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="272.2051578996101" y="137.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="242.20515789961007" y="150.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="252.20515789961007" y="150.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="262.2051578996101" y="150.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="272.2051578996101" y="150.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="242.20515789961007" y="163.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="252.20515789961007" y="163.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="262.2051578996101" y="163.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="272.2051578996101" y="163.01315789473682" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="242.20134065060304" y="99.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="252.20134065060304" y="99.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="262.201340650603" y="99.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="272.201340650603" y="99.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="242.20134065060304" y="112.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="252.20134065060304" y="112.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="262.201340650603" y="112.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="272.201340650603" y="112.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="242.20134065060304" y="125.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="252.20134065060304" y="125.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="262.201340650603" y="125.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="272.201340650603" y="125.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="242.20134065060304" y="138.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="252.20134065060304" y="138.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="262.201340650603" y="138.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="272.201340650603" y="138.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="242.20134065060304" y="151.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="252.20134065060304" y="151.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="262.201340650603" y="151.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="272.201340650603" y="151.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="242.20134065060304" y="164.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="252.20134065060304" y="164.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="262.201340650603" y="164.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="272.201340650603" y="164.61935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
     </g>
   </g>
   <text x="230" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#3  projectlearn-project-based-learning — 238 commits on the default branch · 14.1 MB · 0 stars · pushed 30 May 2026 (dormant)</title>projectlearn-pr…</text>
   <text x="230" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#3  projectlearn-project-based-learning — 238 commits on the default branch · 14.1 MB · 0 stars · pushed 30 May 2026 (dormant)</title>○ 238</text>
   <g>
     <title>#4  tbot-v3 — 204 commits on the default branch · 8.9 MB · 1 star · pushed 27 Nov 2026 (occupied) · private</title>
-  <polygon points="390.8769830964863,186 390.8769830964863,100.86842105263158 406.8769830964863,92.86842105263158 406.8769830964863,178" fill="#116329"/>
-  <polygon points="335,100.86842105263158 390.8769830964863,100.86842105263158 406.8769830964863,92.86842105263158 351,92.86842105263158" fill="#3FB950"/>
-  <polygon points="335,186 390.8769830964863,186 390.8769830964863,100.86842105263158 335,100.86842105263158" fill="#1A7F37"/>
+  <polygon points="390.8709070377417,186 390.8709070377417,102.24516129032259 406.8709070377417,94.24516129032259 406.8709070377417,178" fill="#116329"/>
+  <polygon points="335,102.24516129032259 390.8709070377417,102.24516129032259 406.8709070377417,94.24516129032259 351,94.24516129032259" fill="#3FB950"/>
+  <polygon points="335,186 390.8709070377417,186 390.8709070377417,102.24516129032259 335,102.24516129032259" fill="#1A7F37"/>
     <g class="win w3">
-  <rect x="345.9384915482432" y="109.86842105263158" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="355.9384915482432" y="109.86842105263158" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="365.9384915482432" y="109.86842105263158" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="375.9384915482432" y="109.86842105263158" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="345.9384915482432" y="122.86842105263158" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="355.9384915482432" y="122.86842105263158" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="365.9384915482432" y="122.86842105263158" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="375.9384915482432" y="122.86842105263158" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="345.9384915482432" y="135.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="355.9384915482432" y="135.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="365.9384915482432" y="135.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="375.9384915482432" y="135.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="345.9384915482432" y="148.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="355.9384915482432" y="148.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="365.9384915482432" y="148.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="375.9384915482432" y="148.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="345.9384915482432" y="161.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="355.9384915482432" y="161.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="365.9384915482432" y="161.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="375.9384915482432" y="161.86842105263156" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="345.9354535188708" y="111.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="355.9354535188708" y="111.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="365.9354535188708" y="111.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="375.9354535188708" y="111.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="345.9354535188708" y="124.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="355.9354535188708" y="124.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="365.9354535188708" y="124.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="375.9354535188708" y="124.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="345.9354535188708" y="137.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="355.9354535188708" y="137.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="365.9354535188708" y="137.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="375.9354535188708" y="137.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="345.9354535188708" y="150.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="355.9354535188708" y="150.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="365.9354535188708" y="150.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="375.9354535188708" y="150.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="345.9354535188708" y="163.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="355.9354535188708" y="163.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="365.9354535188708" y="163.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="375.9354535188708" y="163.24516129032259" width="4" height="5" rx="1" fill="#7EE787"/>
     </g>
   </g>
-  <polygon points="358.58849154824316,80.86842105263158 359.4866274137461,83.63224308522666 362.39271761342377,83.63235307513179 360.0417059051421,85.34059902003649 360.93963255741306,88.10448903013136 358.58849154824316,86.39642105263158 356.23735053907325,88.10448903013136 357.1352771913442,85.34059902003649 354.78426548306254,83.63235307513179 357.69035568274023,83.63224308522666" fill="#3FB950"/>
-  <text x="365.58849154824316" y="88.26842105263158" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#4  tbot-v3 — 204 commits on the default branch · 8.9 MB · 1 star · pushed 27 Nov 2026 (occupied) · private</title>1</text>
+  <polygon points="358.5854535188708,82.24516129032259 359.4835893843737,85.00898332291767 362.3896795840514,85.0090933128228 360.03866787576976,86.7173392577275 360.9365945280407,89.48122926782237 358.5854535188708,87.77316129032259 356.2343125097009,89.48122926782237 357.1322391619718,86.7173392577275 354.7812274536902,85.0090933128228 357.68731765336787,85.00898332291767" fill="#3FB950"/>
+  <text x="365.5854535188708" y="89.64516129032259" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#4  tbot-v3 — 204 commits on the default branch · 8.9 MB · 1 star · pushed 27 Nov 2026 (occupied) · private</title>1</text>
   <text x="335" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#4  tbot-v3 — 204 commits on the default branch · 8.9 MB · 1 star · pushed 27 Nov 2026 (occupied) · private</title>tbot-v3</text>
   <text x="335" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#4  tbot-v3 — 204 commits on the default branch · 8.9 MB · 1 star · pushed 27 Nov 2026 (occupied) · private</title>● 204 · private</text>
   <g>
-    <title>#5  Daboggieman — 152 commits on the default branch · 7.7 MB · 0 stars · pushed 2 Dec 2026 (occupied)</title>
-  <polygon points="495.13773074521333,186 495.13773074521333,119 511.13773074521333,111 511.13773074521333,178" fill="#116329"/>
-  <polygon points="440,119 495.13773074521333,119 511.13773074521333,111 456,111" fill="#3FB950"/>
-  <polygon points="440,186 495.13773074521333,186 495.13773074521333,119 440,119" fill="#1A7F37"/>
+    <title>#5  Daboggieman — 153 commits on the default branch · 7.7 MB · 0 stars · pushed 5 Dec 2026 (occupied)</title>
+  <polygon points="495.13910009858887,186 495.13910009858887,119.68387096774194 511.13910009858887,111.68387096774194 511.13910009858887,178" fill="#116329"/>
+  <polygon points="440,119.68387096774194 495.13910009858887,119.68387096774194 511.13910009858887,111.68387096774194 456,111.68387096774194" fill="#3FB950"/>
+  <polygon points="440,186 495.13910009858887,186 495.13910009858887,119.68387096774194 440,119.68387096774194" fill="#1A7F37"/>
     <g class="win w4">
-  <rect x="450.56886537260664" y="128" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="460.56886537260664" y="128" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="470.56886537260664" y="128" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="480.56886537260664" y="128" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="450.56886537260664" y="141" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="460.56886537260664" y="141" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="470.56886537260664" y="141" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="480.56886537260664" y="141" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="450.56886537260664" y="154" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="460.56886537260664" y="154" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="470.56886537260664" y="154" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="480.56886537260664" y="154" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="450.56886537260664" y="167" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="460.56886537260664" y="167" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="470.56886537260664" y="167" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="480.56886537260664" y="167" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="450.56955004929443" y="128.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="460.56955004929443" y="128.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="470.56955004929443" y="128.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="480.56955004929443" y="128.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="450.56955004929443" y="141.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="460.56955004929443" y="141.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="470.56955004929443" y="141.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="480.56955004929443" y="141.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="450.56955004929443" y="154.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="460.56955004929443" y="154.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="470.56955004929443" y="154.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="480.56955004929443" y="154.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="450.56955004929443" y="167.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="460.56955004929443" y="167.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="470.56955004929443" y="167.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="480.56955004929443" y="167.68387096774194" width="4" height="5" rx="1" fill="#7EE787"/>
     </g>
   </g>
-  <text x="440" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#5  Daboggieman — 152 commits on the default branch · 7.7 MB · 0 stars · pushed 2 Dec 2026 (occupied)</title>Daboggieman</text>
-  <text x="440" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#5  Daboggieman — 152 commits on the default branch · 7.7 MB · 0 stars · pushed 2 Dec 2026 (occupied)</title>● 152</text>
+  <text x="440" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#5  Daboggieman — 153 commits on the default branch · 7.7 MB · 0 stars · pushed 5 Dec 2026 (occupied)</title>Daboggieman</text>
+  <text x="440" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#5  Daboggieman — 153 commits on the default branch · 7.7 MB · 0 stars · pushed 5 Dec 2026 (occupied)</title>● 153</text>
   <g>
     <title>#6  gsmhub — 143 commits on the default branch · 2.4 MB · 1 star · pushed 27 Nov 2026 (occupied)</title>
-  <polygon points="596.092017774231,186 596.092017774231,122.13815789473685 612.092017774231,114.13815789473685 612.092017774231,178" fill="#116329"/>
-  <polygon points="545,122.13815789473685 596.092017774231,122.13815789473685 612.092017774231,114.13815789473685 561,114.13815789473685" fill="#3FB950"/>
-  <polygon points="545,186 596.092017774231,186 596.092017774231,122.13815789473685 545,122.13815789473685" fill="#1A7F37"/>
+  <polygon points="596.0888852995854,186 596.0888852995854,123.1032258064516 612.0888852995854,115.1032258064516 612.0888852995854,178" fill="#116329"/>
+  <polygon points="545,123.1032258064516 596.0888852995854,123.1032258064516 612.0888852995854,115.1032258064516 561,115.1032258064516" fill="#3FB950"/>
+  <polygon points="545,186 596.0888852995854,186 596.0888852995854,123.1032258064516 545,123.1032258064516" fill="#1A7F37"/>
     <g class="win w5">
-  <rect x="553.5460088871155" y="131.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="563.5460088871155" y="131.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="573.5460088871155" y="131.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="583.5460088871155" y="131.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="553.5460088871155" y="144.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="563.5460088871155" y="144.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="573.5460088871155" y="144.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="583.5460088871155" y="144.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="553.5460088871155" y="157.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="563.5460088871155" y="157.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="573.5460088871155" y="157.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="583.5460088871155" y="157.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="553.5460088871155" y="170.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="563.5460088871155" y="170.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="573.5460088871155" y="170.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="583.5460088871155" y="170.13815789473685" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="553.5444426497927" y="132.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="563.5444426497927" y="132.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="573.5444426497927" y="132.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="583.5444426497927" y="132.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="553.5444426497927" y="145.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="563.5444426497927" y="145.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="573.5444426497927" y="145.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="583.5444426497927" y="145.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="553.5444426497927" y="158.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="563.5444426497927" y="158.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="573.5444426497927" y="158.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="583.5444426497927" y="158.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="553.5444426497927" y="171.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="563.5444426497927" y="171.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="573.5444426497927" y="171.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="583.5444426497927" y="171.1032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
     </g>
   </g>
-  <polygon points="566.1960088871155,102.13815789473685 567.0941447526184,104.90197992733194 570.0002349522961,104.90208991723706 567.6492232440145,106.61033586214177 568.5471498962853,109.37422587223664 566.1960088871155,107.66615789473686 563.8448678779456,109.37422587223664 564.7427945302164,106.61033586214177 562.3917828219348,104.90208991723706 565.2978730216125,104.90197992733194" fill="#3FB950"/>
-  <text x="573.1960088871155" y="109.53815789473686" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#6  gsmhub — 143 commits on the default branch · 2.4 MB · 1 star · pushed 27 Nov 2026 (occupied)</title>1</text>
+  <polygon points="566.1944426497927,103.1032258064516 567.0925785152956,105.86704783904669 569.9986687149733,105.86715782895182 567.6476570066917,107.57540377385652 568.5455836589625,110.33929378395139 566.1944426497927,108.63122580645161 563.8433016406228,110.33929378395139 564.7412282928937,107.57540377385652 562.3902165846121,105.86715782895182 565.2963067842898,105.86704783904669" fill="#3FB950"/>
+  <text x="573.1944426497927" y="110.50322580645161" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#6  gsmhub — 143 commits on the default branch · 2.4 MB · 1 star · pushed 27 Nov 2026 (occupied)</title>1</text>
   <text x="545" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#6  gsmhub — 143 commits on the default branch · 2.4 MB · 1 star · pushed 27 Nov 2026 (occupied)</title>gsmhub</text>
   <text x="545" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#6  gsmhub — 143 commits on the default branch · 2.4 MB · 1 star · pushed 27 Nov 2026 (occupied)</title>● 143</text>
   <g>
-    <title>#7  cee-tailor — 96 commits on the default branch · 1.2 MB · 0 stars · pushed 27 Nov 2026 (occupied) · private</title>
-  <polygon points="699.658589437107,186 699.658589437107,138.5263157894737 715.658589437107,130.5263157894737 715.658589437107,178" fill="#116329"/>
-  <polygon points="650,138.5263157894737 699.658589437107,138.5263157894737 715.658589437107,130.5263157894737 666,130.5263157894737" fill="#3FB950"/>
-  <polygon points="650,186 699.658589437107,186 699.658589437107,138.5263157894737 650,138.5263157894737" fill="#1A7F37"/>
+    <title>#7  markbook — 131 commits on the default branch · 2.8 MB · 0 stars · pushed 5 Dec 2026 (occupied)</title>
+  <polygon points="701.5087138866954,186 701.5087138866954,127.20645161290322 717.5087138866954,119.20645161290322 717.5087138866954,178" fill="#116329"/>
+  <polygon points="650,127.20645161290322 701.5087138866954,127.20645161290322 717.5087138866954,119.20645161290322 666,119.20645161290322" fill="#3FB950"/>
+  <polygon points="650,186 701.5087138866954,186 701.5087138866954,127.20645161290322 650,127.20645161290322" fill="#1A7F37"/>
     <g class="win w6">
-  <rect x="662.8292947185536" y="147.5263157894737" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="672.8292947185536" y="147.5263157894737" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="682.8292947185536" y="147.5263157894737" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="662.8292947185536" y="160.5263157894737" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="672.8292947185536" y="160.5263157894737" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="682.8292947185536" y="160.5263157894737" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="662.8292947185536" y="173.5263157894737" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="672.8292947185536" y="173.5263157894737" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="682.8292947185536" y="173.5263157894737" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="658.7543569433477" y="136.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="668.7543569433477" y="136.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="678.7543569433477" y="136.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="688.7543569433477" y="136.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="658.7543569433477" y="149.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="668.7543569433477" y="149.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="678.7543569433477" y="149.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="688.7543569433477" y="149.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="658.7543569433477" y="162.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="668.7543569433477" y="162.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="678.7543569433477" y="162.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="688.7543569433477" y="162.2064516129032" width="4" height="5" rx="1" fill="#7EE787"/>
     </g>
   </g>
-  <text x="650" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#7  cee-tailor — 96 commits on the default branch · 1.2 MB · 0 stars · pushed 27 Nov 2026 (occupied) · private</title>cee-tailor</text>
-  <text x="650" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#7  cee-tailor — 96 commits on the default branch · 1.2 MB · 0 stars · pushed 27 Nov 2026 (occupied) · private</title>● 96 · private</text>
+  <text x="650" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#7  markbook — 131 commits on the default branch · 2.8 MB · 0 stars · pushed 5 Dec 2026 (occupied)</title>markbook</text>
+  <text x="650" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#7  markbook — 131 commits on the default branch · 2.8 MB · 0 stars · pushed 5 Dec 2026 (occupied)</title>● 131</text>
   <g>
-    <title>#8  markbook — 84 commits on the default branch · 2.6 MB · 0 stars · pushed 28 Nov 2026 (occupied)</title>
-  <polygon points="806.3472340388329,186 806.3472340388329,142.71052631578948 822.3472340388329,134.71052631578948 822.3472340388329,178" fill="#116329"/>
-  <polygon points="755,142.71052631578948 806.3472340388329,142.71052631578948 822.3472340388329,134.71052631578948 771,134.71052631578948" fill="#3FB950"/>
-  <polygon points="755,186 806.3472340388329,186 806.3472340388329,142.71052631578948 755,142.71052631578948" fill="#1A7F37"/>
+    <title>#8  cee-tailor — 96 commits on the default branch · 1.2 MB · 0 stars · pushed 27 Nov 2026 (occupied) · private</title>
+  <polygon points="804.6563387696588,186 804.6563387696588,139.1741935483871 820.6563387696588,131.1741935483871 820.6563387696588,178" fill="#116329"/>
+  <polygon points="755,139.1741935483871 804.6563387696588,139.1741935483871 820.6563387696588,131.1741935483871 771,131.1741935483871" fill="#3FB950"/>
+  <polygon points="755,186 804.6563387696588,186 804.6563387696588,139.1741935483871 755,139.1741935483871" fill="#1A7F37"/>
     <g class="win w7">
-  <rect x="763.6736170194164" y="151.71052631578948" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="773.6736170194164" y="151.71052631578948" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="783.6736170194164" y="151.71052631578948" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="793.6736170194164" y="151.71052631578948" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="763.6736170194164" y="164.71052631578948" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="773.6736170194164" y="164.71052631578948" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="783.6736170194164" y="164.71052631578948" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="793.6736170194164" y="164.71052631578948" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="767.8281693848294" y="148.1741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="777.8281693848294" y="148.1741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="787.8281693848294" y="148.1741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="767.8281693848294" y="161.1741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="777.8281693848294" y="161.1741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="787.8281693848294" y="161.1741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
     </g>
   </g>
-  <text x="755" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#8  markbook — 84 commits on the default branch · 2.6 MB · 0 stars · pushed 28 Nov 2026 (occupied)</title>markbook</text>
-  <text x="755" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#8  markbook — 84 commits on the default branch · 2.6 MB · 0 stars · pushed 28 Nov 2026 (occupied)</title>● 84</text>
-  <polygon points="20,311 36,303 823.4195700542723,303 823.4195700542723,311" fill="#161B22"/>
-  <rect x="20" y="311" width="803.4195700542723" height="9" rx="0" fill="#161B22"/>
-  <line x1="20" y1="311" x2="823.4195700542723" y2="311" stroke="#30363D" stroke-width="1"/>
+  <text x="755" y="212" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#8  cee-tailor — 96 commits on the default branch · 1.2 MB · 0 stars · pushed 27 Nov 2026 (occupied) · private</title>cee-tailor</text>
+  <text x="755" y="225" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#8  cee-tailor — 96 commits on the default branch · 1.2 MB · 0 stars · pushed 27 Nov 2026 (occupied) · private</title>● 96 · private</text>
+  <polygon points="20,312 36,304 823.4156209045791,304 823.4156209045791,312" fill="#161B22"/>
+  <rect x="20" y="312" width="803.4156209045791" height="9" rx="0" fill="#161B22"/>
+  <line x1="20" y1="312" x2="823.4156209045791" y2="312" stroke="#30363D" stroke-width="1"/>
   <g>
-    <title>#9  python-study — 75 commits on the default branch · 343.0 kB · 5 stars · pushed 10 Nov 2026 (occupied)</title>
-  <polygon points="67.91190327220602,311 67.91190327220602,270.8486842105263 83.91190327220602,262.8486842105263 83.91190327220602,303" fill="#116329"/>
-  <polygon points="20,270.8486842105263 67.91190327220602,270.8486842105263 83.91190327220602,262.8486842105263 36,262.8486842105263" fill="#3FB950"/>
-  <polygon points="20,311 67.91190327220602,311 67.91190327220602,270.8486842105263 20,270.8486842105263" fill="#1A7F37"/>
+    <title>#9  python-study — 78 commits on the default branch · 545.0 kB · 5 stars · pushed 5 Dec 2026 (occupied)</title>
+  <polygon points="68.40851779241088,312 68.40851779241088,271.3290322580645 84.40851779241088,263.3290322580645 84.40851779241088,304" fill="#116329"/>
+  <polygon points="20,271.3290322580645 68.40851779241088,271.3290322580645 84.40851779241088,263.3290322580645 36,263.3290322580645" fill="#3FB950"/>
+  <polygon points="20,312 68.40851779241088,312 68.40851779241088,271.3290322580645 20,271.3290322580645" fill="#1A7F37"/>
     <g class="win w8">
-  <rect x="31.95595163610301" y="279.8486842105263" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="41.95595163610301" y="279.8486842105263" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="51.95595163610301" y="279.8486842105263" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="31.95595163610301" y="292.8486842105263" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="41.95595163610301" y="292.8486842105263" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="51.95595163610301" y="292.8486842105263" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="32.20425889620544" y="280.3290322580645" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="42.20425889620544" y="280.3290322580645" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="52.20425889620544" y="280.3290322580645" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="32.20425889620544" y="293.3290322580645" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="42.20425889620544" y="293.3290322580645" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="52.20425889620544" y="293.3290322580645" width="4" height="5" rx="1" fill="#7EE787"/>
     </g>
   </g>
-  <polygon points="39.60595163610301,250.8486842105263 40.50408750160591,253.61250624312137 43.41017770128362,253.6126162330265 41.059165993002004,255.32086217793122 41.9570926452729,258.0847521880261 39.60595163610301,256.3766842105263 37.254810626933114,258.0847521880261 38.15273727920401,255.32086217793122 35.80172557092239,253.6126162330265 38.70781577060011,253.61250624312137" fill="#3FB950"/>
-  <text x="46.60595163610301" y="258.2486842105263" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#9  python-study — 75 commits on the default branch · 343.0 kB · 5 stars · pushed 10 Nov 2026 (occupied)</title>5</text>
-  <text x="20" y="337" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#9  python-study — 75 commits on the default branch · 343.0 kB · 5 stars · pushed 10 Nov 2026 (occupied)</title>python-study</text>
-  <text x="20" y="350" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#9  python-study — 75 commits on the default branch · 343.0 kB · 5 stars · pushed 10 Nov 2026 (occupied)</title>● 75</text>
+  <polygon points="39.85425889620544,251.3290322580645 40.75239476170834,254.09285429065957 43.65848496138605,254.0929642805647 41.30747325310443,255.80121022546942 42.20539990537533,258.5651002355643 39.85425889620544,256.8570322580645 37.50311788703554,258.5651002355643 38.40104453930644,255.80121022546942 36.05003283102482,254.0929642805647 38.956123030702535,254.09285429065957" fill="#3FB950"/>
+  <text x="46.85425889620544" y="258.7290322580645" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#9  python-study — 78 commits on the default branch · 545.0 kB · 5 stars · pushed 5 Dec 2026 (occupied)</title>5</text>
+  <text x="20" y="338" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#9  python-study — 78 commits on the default branch · 545.0 kB · 5 stars · pushed 5 Dec 2026 (occupied)</title>python-study</text>
+  <text x="20" y="351" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#9  python-study — 78 commits on the default branch · 545.0 kB · 5 stars · pushed 5 Dec 2026 (occupied)</title>● 78</text>
   <g>
     <title>#10  RYLA-2025 — 66 commits on the default branch · 23.2 MB · 0 stars · pushed 12 Jul 2025 (dormant) · private</title>
-  <polygon points="186.89822844870986,311 186.89822844870986,273.9868421052632 202.89822844870986,265.9868421052632 202.89822844870986,303" fill="#21262D"/>
-  <polygon points="125,273.9868421052632 186.89822844870986,273.9868421052632 202.89822844870986,265.9868421052632 141,265.9868421052632" fill="#484F58"/>
-  <polygon points="125,311 186.89822844870986,311 186.89822844870986,273.9868421052632 125,273.9868421052632" fill="#30363D"/>
+  <polygon points="186.88844827909267,312 186.88844827909267,275.43225806451613 202.88844827909267,267.43225806451613 202.88844827909267,304" fill="#21262D"/>
+  <polygon points="125,275.43225806451613 186.88844827909267,275.43225806451613 202.88844827909267,267.43225806451613 141,267.43225806451613" fill="#484F58"/>
+  <polygon points="125,312 186.88844827909267,312 186.88844827909267,275.43225806451613 125,275.43225806451613" fill="#30363D"/>
     <g class="win w9">
-  <rect x="133.94911422435493" y="282.9868421052632" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="143.94911422435493" y="282.9868421052632" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="153.94911422435493" y="282.9868421052632" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="163.94911422435493" y="282.9868421052632" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="173.94911422435493" y="282.9868421052632" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="133.94911422435493" y="295.9868421052632" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="143.94911422435493" y="295.9868421052632" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="153.94911422435493" y="295.9868421052632" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="163.94911422435493" y="295.9868421052632" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="173.94911422435493" y="295.9868421052632" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="133.94422413954635" y="284.43225806451613" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="143.94422413954635" y="284.43225806451613" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="153.94422413954635" y="284.43225806451613" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="163.94422413954635" y="284.43225806451613" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="173.94422413954635" y="284.43225806451613" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="133.94422413954635" y="297.43225806451613" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="143.94422413954635" y="297.43225806451613" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="153.94422413954635" y="297.43225806451613" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="163.94422413954635" y="297.43225806451613" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="173.94422413954635" y="297.43225806451613" width="4" height="5" rx="1" fill="#0D1117"/>
     </g>
   </g>
-  <text x="125" y="337" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#10  RYLA-2025 — 66 commits on the default branch · 23.2 MB · 0 stars · pushed 12 Jul 2025 (dormant) · private</title>RYLA-2025</text>
-  <text x="125" y="350" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#10  RYLA-2025 — 66 commits on the default branch · 23.2 MB · 0 stars · pushed 12 Jul 2025 (dormant) · private</title>○ 66 · private</text>
+  <text x="125" y="338" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#10  RYLA-2025 — 66 commits on the default branch · 23.2 MB · 0 stars · pushed 12 Jul 2025 (dormant) · private</title>RYLA-2025</text>
+  <text x="125" y="351" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#10  RYLA-2025 — 66 commits on the default branch · 23.2 MB · 0 stars · pushed 12 Jul 2025 (dormant) · private</title>○ 66 · private</text>
   <g>
     <title>#11  seeker — 65 commits on the default branch · 2.2 MB · 0 stars · pushed 23 Nov 2026 (occupied)</title>
-  <polygon points="280.8826078892696,311 280.8826078892696,274.3355263157895 296.8826078892696,266.3355263157895 296.8826078892696,303" fill="#116329"/>
-  <polygon points="230,274.3355263157895 280.8826078892696,274.3355263157895 296.8826078892696,266.3355263157895 246,266.3355263157895" fill="#3FB950"/>
-  <polygon points="230,311 280.8826078892696,311 280.8826078892696,274.3355263157895 230,274.3355263157895" fill="#1A7F37"/>
+  <polygon points="280.8796042380461,312 280.8796042380461,275.7741935483871 296.8796042380461,267.7741935483871 296.8796042380461,304" fill="#116329"/>
+  <polygon points="230,275.7741935483871 280.8796042380461,275.7741935483871 296.8796042380461,267.7741935483871 246,267.7741935483871" fill="#3FB950"/>
+  <polygon points="230,312 280.8796042380461,312 280.8796042380461,275.7741935483871 230,275.7741935483871" fill="#1A7F37"/>
     <g class="win w10">
-  <rect x="238.4413039446348" y="283.3355263157895" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="248.4413039446348" y="283.3355263157895" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="258.4413039446348" y="283.3355263157895" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="268.4413039446348" y="283.3355263157895" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="238.4413039446348" y="296.3355263157895" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="248.4413039446348" y="296.3355263157895" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="258.4413039446348" y="296.3355263157895" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="268.4413039446348" y="296.3355263157895" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="238.43980211902306" y="284.7741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="248.43980211902306" y="284.7741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="258.43980211902306" y="284.7741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="268.43980211902306" y="284.7741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="238.43980211902306" y="297.7741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="248.43980211902306" y="297.7741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="258.43980211902306" y="297.7741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="268.43980211902306" y="297.7741935483871" width="4" height="5" rx="1" fill="#7EE787"/>
     </g>
   </g>
-  <text x="230" y="337" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#11  seeker — 65 commits on the default branch · 2.2 MB · 0 stars · pushed 23 Nov 2026 (occupied)</title>seeker</text>
-  <text x="230" y="350" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#11  seeker — 65 commits on the default branch · 2.2 MB · 0 stars · pushed 23 Nov 2026 (occupied)</title>● 65</text>
+  <text x="230" y="338" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#11  seeker — 65 commits on the default branch · 2.2 MB · 0 stars · pushed 23 Nov 2026 (occupied)</title>seeker</text>
+  <text x="230" y="351" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#11  seeker — 65 commits on the default branch · 2.2 MB · 0 stars · pushed 23 Nov 2026 (occupied)</title>● 65</text>
   <g>
     <title>#12  sessium — 50 commits on the default branch · 1.1 MB · 0 stars · pushed 21 Nov 2026 (occupied)</title>
-  <polygon points="384.5401569564585,311 384.5401569564585,279.5657894736842 400.5401569564585,271.5657894736842 400.5401569564585,303" fill="#116329"/>
-  <polygon points="335,279.5657894736842 384.5401569564585,279.5657894736842 400.5401569564585,271.5657894736842 351,271.5657894736842" fill="#3FB950"/>
-  <polygon points="335,311 384.5401569564585,311 384.5401569564585,279.5657894736842 335,279.5657894736842" fill="#1A7F37"/>
+  <polygon points="384.5379791455397,312 384.5379791455397,280.9032258064516 400.5379791455397,272.9032258064516 400.5379791455397,304" fill="#116329"/>
+  <polygon points="335,280.9032258064516 384.5379791455397,280.9032258064516 400.5379791455397,272.9032258064516 351,272.9032258064516" fill="#3FB950"/>
+  <polygon points="335,312 384.5379791455397,312 384.5379791455397,280.9032258064516 335,280.9032258064516" fill="#1A7F37"/>
     <g class="win w11">
-  <rect x="347.77007847822927" y="288.5657894736842" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="357.77007847822927" y="288.5657894736842" width="4" height="5" rx="1" fill="#7EE787"/>
-  <rect x="367.77007847822927" y="288.5657894736842" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="347.76898957276984" y="289.9032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="357.76898957276984" y="289.9032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
+  <rect x="367.76898957276984" y="289.9032258064516" width="4" height="5" rx="1" fill="#7EE787"/>
     </g>
   </g>
-  <text x="335" y="337" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#12  sessium — 50 commits on the default branch · 1.1 MB · 0 stars · pushed 21 Nov 2026 (occupied)</title>sessium</text>
-  <text x="335" y="350" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#12  sessium — 50 commits on the default branch · 1.1 MB · 0 stars · pushed 21 Nov 2026 (occupied)</title>● 50</text>
+  <text x="335" y="338" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#12  sessium — 50 commits on the default branch · 1.1 MB · 0 stars · pushed 21 Nov 2026 (occupied)</title>sessium</text>
+  <text x="335" y="351" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#12  sessium — 50 commits on the default branch · 1.1 MB · 0 stars · pushed 21 Nov 2026 (occupied)</title>● 50</text>
   <g>
     <title>#13  campusflow-adogah — 38 commits on the default branch · 56.0 kB · 0 stars · pushed 14 Oct 2026 (dormant)</title>
-  <polygon points="486.77252558214263,311 486.77252558214263,283.75 502.77252558214263,275.75 502.77252558214263,303" fill="#21262D"/>
-  <polygon points="440,283.75 486.77252558214263,283.75 502.77252558214263,275.75 456,275.75" fill="#484F58"/>
-  <polygon points="440,311 486.77252558214263,311 486.77252558214263,283.75 440,283.75" fill="#30363D"/>
+  <polygon points="486.7720503448386,312 486.7720503448386,285.0064516129032 502.7720503448386,277.0064516129032 502.7720503448386,304" fill="#21262D"/>
+  <polygon points="440,285.0064516129032 486.7720503448386,285.0064516129032 502.7720503448386,277.0064516129032 456,277.0064516129032" fill="#484F58"/>
+  <polygon points="440,312 486.7720503448386,312 486.7720503448386,285.0064516129032 440,285.0064516129032" fill="#30363D"/>
     <g class="win w12">
-  <rect x="451.3862627910713" y="292.75" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="461.3862627910713" y="292.75" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="471.3862627910713" y="292.75" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="451.3860251724193" y="294.0064516129032" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="461.3860251724193" y="294.0064516129032" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="471.3860251724193" y="294.0064516129032" width="4" height="5" rx="1" fill="#0D1117"/>
     </g>
   </g>
-  <text x="440" y="337" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#13  campusflow-adogah — 38 commits on the default branch · 56.0 kB · 0 stars · pushed 14 Oct 2026 (dormant)</title>campusflow-adog…</text>
-  <text x="440" y="350" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#13  campusflow-adogah — 38 commits on the default branch · 56.0 kB · 0 stars · pushed 14 Oct 2026 (dormant)</title>○ 38</text>
+  <text x="440" y="338" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#13  campusflow-adogah — 38 commits on the default branch · 56.0 kB · 0 stars · pushed 14 Oct 2026 (dormant)</title>campusflow-adog…</text>
+  <text x="440" y="351" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#13  campusflow-adogah — 38 commits on the default branch · 56.0 kB · 0 stars · pushed 14 Oct 2026 (dormant)</title>○ 38</text>
   <g>
     <title>#14  crosswise — 37 commits on the default branch · 165.0 kB · 0 stars · pushed 2 Nov 2026 (dormant)</title>
-  <polygon points="592.3260528356589,311 592.3260528356589,284.0986842105263 608.3260528356589,276.0986842105263 608.3260528356589,303" fill="#21262D"/>
-  <polygon points="545,284.0986842105263 592.3260528356589,284.0986842105263 608.3260528356589,276.0986842105263 561,276.0986842105263" fill="#484F58"/>
-  <polygon points="545,311 592.3260528356589,311 592.3260528356589,284.0986842105263 545,284.0986842105263" fill="#30363D"/>
+  <polygon points="592.3252370830298,312 592.3252370830298,285.3483870967742 608.3252370830298,277.3483870967742 608.3252370830298,304" fill="#21262D"/>
+  <polygon points="545,285.3483870967742 592.3252370830298,285.3483870967742 608.3252370830298,277.3483870967742 561,277.3483870967742" fill="#484F58"/>
+  <polygon points="545,312 592.3252370830298,312 592.3252370830298,285.3483870967742 545,285.3483870967742" fill="#30363D"/>
     <g class="win w13">
-  <rect x="556.6630264178294" y="293.0986842105263" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="566.6630264178294" y="293.0986842105263" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="576.6630264178294" y="293.0986842105263" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="556.6626185415149" y="294.3483870967742" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="566.6626185415149" y="294.3483870967742" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="576.6626185415149" y="294.3483870967742" width="4" height="5" rx="1" fill="#0D1117"/>
     </g>
   </g>
-  <text x="545" y="337" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#14  crosswise — 37 commits on the default branch · 165.0 kB · 0 stars · pushed 2 Nov 2026 (dormant)</title>crosswise</text>
-  <text x="545" y="350" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#14  crosswise — 37 commits on the default branch · 165.0 kB · 0 stars · pushed 2 Nov 2026 (dormant)</title>○ 37</text>
+  <text x="545" y="338" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#14  crosswise — 37 commits on the default branch · 165.0 kB · 0 stars · pushed 2 Nov 2026 (dormant)</title>crosswise</text>
+  <text x="545" y="351" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#14  crosswise — 37 commits on the default branch · 165.0 kB · 0 stars · pushed 2 Nov 2026 (dormant)</title>○ 37</text>
   <g>
     <title>#15  learn2earn-lender — 24 commits on the default branch · 467.0 kB · 0 stars · pushed 9 Oct 2026 (dormant)</title>
-  <polygon points="698.2308855823068,311 698.2308855823068,288.63157894736844 714.2308855823068,280.63157894736844 714.2308855823068,303" fill="#21262D"/>
-  <polygon points="650,288.63157894736844 698.2308855823068,288.63157894736844 714.2308855823068,280.63157894736844 666,280.63157894736844" fill="#484F58"/>
-  <polygon points="650,311 698.2308855823068,311 698.2308855823068,288.63157894736844 650,288.63157894736844" fill="#30363D"/>
+  <polygon points="698.2295132005057,312 698.2295132005057,289.7935483870968 714.2295132005057,281.7935483870968 714.2295132005057,304" fill="#21262D"/>
+  <polygon points="650,289.7935483870968 698.2295132005057,289.7935483870968 714.2295132005057,281.7935483870968 666,281.7935483870968" fill="#484F58"/>
+  <polygon points="650,312 698.2295132005057,312 698.2295132005057,289.7935483870968 650,289.7935483870968" fill="#30363D"/>
     <g class="win w14">
-  <rect x="662.1154427911533" y="297.63157894736844" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="672.1154427911533" y="297.63157894736844" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="682.1154427911533" y="297.63157894736844" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="662.1147566002529" y="298.7935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="672.1147566002529" y="298.7935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="682.1147566002529" y="298.7935483870968" width="4" height="5" rx="1" fill="#0D1117"/>
     </g>
   </g>
-  <text x="650" y="337" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#15  learn2earn-lender — 24 commits on the default branch · 467.0 kB · 0 stars · pushed 9 Oct 2026 (dormant)</title>learn2earn-lend…</text>
-  <text x="650" y="350" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#15  learn2earn-lender — 24 commits on the default branch · 467.0 kB · 0 stars · pushed 9 Oct 2026 (dormant)</title>○ 24</text>
+  <text x="650" y="338" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#15  learn2earn-lender — 24 commits on the default branch · 467.0 kB · 0 stars · pushed 9 Oct 2026 (dormant)</title>learn2earn-lend…</text>
+  <text x="650" y="351" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#15  learn2earn-lender — 24 commits on the default branch · 467.0 kB · 0 stars · pushed 9 Oct 2026 (dormant)</title>○ 24</text>
   <g>
     <title>#16  golang-study — 23 commits on the default branch · 3.8 MB · 3 stars · pushed 2 Jul 2026 (dormant)</title>
-  <polygon points="807.4195700542723,311 807.4195700542723,288.98026315789474 823.4195700542723,280.98026315789474 823.4195700542723,303" fill="#21262D"/>
-  <polygon points="755,288.98026315789474 807.4195700542723,288.98026315789474 823.4195700542723,280.98026315789474 771,280.98026315789474" fill="#484F58"/>
-  <polygon points="755,311 807.4195700542723,311 807.4195700542723,288.98026315789474 755,288.98026315789474" fill="#30363D"/>
+  <polygon points="807.4156209045791,312 807.4156209045791,290.13548387096773 823.4156209045791,282.13548387096773 823.4156209045791,304" fill="#21262D"/>
+  <polygon points="755,290.13548387096773 807.4156209045791,290.13548387096773 823.4156209045791,282.13548387096773 771,282.13548387096773" fill="#484F58"/>
+  <polygon points="755,312 807.4156209045791,312 807.4156209045791,290.13548387096773 755,290.13548387096773" fill="#30363D"/>
     <g class="win w15">
-  <rect x="764.2097850271361" y="297.98026315789474" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="774.2097850271361" y="297.98026315789474" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="784.2097850271361" y="297.98026315789474" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="794.2097850271361" y="297.98026315789474" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="764.2078104522896" y="299.13548387096773" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="774.2078104522896" y="299.13548387096773" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="784.2078104522896" y="299.13548387096773" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="794.2078104522896" y="299.13548387096773" width="4" height="5" rx="1" fill="#0D1117"/>
     </g>
   </g>
-  <polygon points="776.8597850271361,268.98026315789474 777.757920892639,271.74408519048984 780.6640110923167,271.74419518039497 778.3129993840352,273.4524411252997 779.210926036306,276.2163311353945 776.8597850271361,274.50826315789476 774.5086440179663,276.2163311353945 775.4065706702371,273.4524411252997 773.0555589619555,271.74419518039497 775.9616491616332,271.74408519048984" fill="#3FB950"/>
-  <text x="783.8597850271361" y="276.3802631578947" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#16  golang-study — 23 commits on the default branch · 3.8 MB · 3 stars · pushed 2 Jul 2026 (dormant)</title>3</text>
-  <text x="755" y="337" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#16  golang-study — 23 commits on the default branch · 3.8 MB · 3 stars · pushed 2 Jul 2026 (dormant)</title>golang-study</text>
-  <text x="755" y="350" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#16  golang-study — 23 commits on the default branch · 3.8 MB · 3 stars · pushed 2 Jul 2026 (dormant)</title>○ 23</text>
-  <polygon points="20,417 36,409 818.2810887484591,409 818.2810887484591,417" fill="#161B22"/>
-  <rect x="20" y="417" width="798.2810887484591" height="9" rx="0" fill="#161B22"/>
-  <line x1="20" y1="417" x2="818.2810887484591" y2="417" stroke="#30363D" stroke-width="1"/>
+  <polygon points="776.8578104522895,270.13548387096773 777.7559463177924,272.89930590356283 780.6620365174701,272.89941589346796 778.3110248091886,274.6076618383727 779.2089514614594,277.3715518484675 776.8578104522895,275.66348387096775 774.5066694431197,277.3715518484675 775.4045960953905,274.6076618383727 773.0535843871089,272.89941589346796 775.9596745867866,272.89930590356283" fill="#3FB950"/>
+  <text x="783.8578104522895" y="277.5354838709677" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#16  golang-study — 23 commits on the default branch · 3.8 MB · 3 stars · pushed 2 Jul 2026 (dormant)</title>3</text>
+  <text x="755" y="338" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#16  golang-study — 23 commits on the default branch · 3.8 MB · 3 stars · pushed 2 Jul 2026 (dormant)</title>golang-study</text>
+  <text x="755" y="351" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#16  golang-study — 23 commits on the default branch · 3.8 MB · 3 stars · pushed 2 Jul 2026 (dormant)</title>○ 23</text>
+  <polygon points="20,418 36,410 818.2803006565471,410 818.2803006565471,418" fill="#161B22"/>
+  <rect x="20" y="418" width="798.2803006565471" height="9" rx="0" fill="#161B22"/>
+  <line x1="20" y1="418" x2="818.2803006565471" y2="418" stroke="#30363D" stroke-width="1"/>
   <g>
     <title>#17  maeker-v2 — 21 commits on the default branch · 375.0 kB · 0 stars · pushed 18 Aug 2026 (dormant) · private</title>
-  <polygon points="67.99909986730327,417 67.99909986730327,395.6776315789474 83.99909986730327,387.6776315789474 83.99909986730327,409" fill="#21262D"/>
-  <polygon points="20,395.6776315789474 67.99909986730327,395.6776315789474 83.99909986730327,387.6776315789474 36,387.6776315789474" fill="#484F58"/>
-  <polygon points="20,417 67.99909986730327,417 67.99909986730327,395.6776315789474 20,395.6776315789474" fill="#30363D"/>
+  <polygon points="67.99787007394315,418 67.99787007394315,396.81935483870967 83.99787007394315,388.81935483870967 83.99787007394315,410" fill="#21262D"/>
+  <polygon points="20,396.81935483870967 67.99787007394315,396.81935483870967 83.99787007394315,388.81935483870967 36,388.81935483870967" fill="#484F58"/>
+  <polygon points="20,418 67.99787007394315,418 67.99787007394315,396.81935483870967 20,396.81935483870967" fill="#30363D"/>
     <g class="win w16">
-  <rect x="31.99954993365164" y="404.6776315789474" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="41.999549933651636" y="404.6776315789474" width="4" height="5" rx="1" fill="#0D1117"/>
-  <rect x="51.999549933651636" y="404.6776315789474" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="31.998935036971577" y="405.81935483870967" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="41.998935036971574" y="405.81935483870967" width="4" height="5" rx="1" fill="#0D1117"/>
+  <rect x="51.998935036971574" y="405.81935483870967" width="4" height="5" rx="1" fill="#0D1117"/>
     </g>
   </g>
-  <text x="20" y="443" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#17  maeker-v2 — 21 commits on the default branch · 375.0 kB · 0 stars · pushed 18 Aug 2026 (dormant) · private</title>maeker-v2</text>
-  <text x="20" y="456" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#17  maeker-v2 — 21 commits on the default branch · 375.0 kB · 0 stars · pushed 18 Aug 2026 (dormant) · private</title>○ 21 · private</text>
+  <text x="20" y="444" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#17  maeker-v2 — 21 commits on the default branch · 375.0 kB · 0 stars · pushed 18 Aug 2026 (dormant) · private</title>maeker-v2</text>
+  <text x="20" y="457" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#17  maeker-v2 — 21 commits on the default branch · 375.0 kB · 0 stars · pushed 18 Aug 2026 (dormant) · private</title>○ 21 · private</text>
   <g>
     <title>#18  tbot-v2 — 20 commits on the default branch · 5.3 MB · 1 star · pushed 13 Sep 2026 (dormant) · private</title>
-  <polygon points="178.61689405139856,417 178.61689405139856,396.0263157894737 194.61689405139856,388.0263157894737 194.61689405139856,409" fill="#21262D"/>
-  <polygon points="125,396.0263157894737 178.61689405139856,396.0263157894737 194.61689405139856,388.0263157894737 141,388.0263157894737" fill="#484F58"/>
-  <polygon points="125,417 178.61689405139856,417 178.61689405139856,396.0263157894737 125,396.0263157894737" fill="#30363D"/>
+  <polygon points="178.61220833965282,418 178.61220833965282,397.16129032258067 194.61220833965282,389.16129032258067 194.61220833965282,410" fill="#21262D"/>
+  <polygon points="125,397.16129032258067 178.61220833965282,397.16129032258067 194.61220833965282,389.16129032258067 141,389.16129032258067" fill="#484F58"/>
+  <polygon points="125,418 178.61220833965282,418 178.61220833965282,397.16129032258067 125,397.16129032258067" fill="#30363D"/>
     <g class="win w17">
     </g>
   </g>
-  <polygon points="147.4584470256993,376.0263157894737 148.35658289120218,378.7901378220688 151.2626730908799,378.7902478119739 148.91166138259828,380.49849375687864 149.80958803486917,383.26238376697347 147.4584470256993,381.5543157894737 145.1073060165294,383.26238376697347 146.0052326688003,380.49849375687864 143.65422096051867,378.7902478119739 146.5603111601964,378.7901378220688" fill="#3FB950"/>
-  <text x="154.4584470256993" y="383.4263157894737" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#18  tbot-v2 — 20 commits on the default branch · 5.3 MB · 1 star · pushed 13 Sep 2026 (dormant) · private</title>1</text>
-  <text x="125" y="443" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#18  tbot-v2 — 20 commits on the default branch · 5.3 MB · 1 star · pushed 13 Sep 2026 (dormant) · private</title>tbot-v2</text>
-  <text x="125" y="456" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#18  tbot-v2 — 20 commits on the default branch · 5.3 MB · 1 star · pushed 13 Sep 2026 (dormant) · private</title>○ 20 · private</text>
+  <polygon points="147.4561041698264,377.16129032258067 148.3542400353293,379.92511235517577 151.26033023500702,379.9252223450809 148.9093185267254,381.6334682899856 149.80724517899628,384.39735830008044 147.4561041698264,382.6892903225807 145.10496316065652,384.39735830008044 146.0028898129274,381.6334682899856 143.6518781046458,379.9252223450809 146.5579683043235,379.92511235517577" fill="#3FB950"/>
+  <text x="154.4561041698264" y="384.56129032258065" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#18  tbot-v2 — 20 commits on the default branch · 5.3 MB · 1 star · pushed 13 Sep 2026 (dormant) · private</title>1</text>
+  <text x="125" y="444" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#18  tbot-v2 — 20 commits on the default branch · 5.3 MB · 1 star · pushed 13 Sep 2026 (dormant) · private</title>tbot-v2</text>
+  <text x="125" y="457" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#18  tbot-v2 — 20 commits on the default branch · 5.3 MB · 1 star · pushed 13 Sep 2026 (dormant) · private</title>○ 20 · private</text>
   <g>
     <title>#19  Maeker — 17 commits on the default branch · 415.0 kB · 0 stars · pushed 27 Jun 2026 (dormant)</title>
-  <polygon points="278.10301758811636,417 278.10301758811636,397.0723684210526 294.10301758811636,389.0723684210526 294.10301758811636,409" fill="#21262D"/>
-  <polygon points="230,397.0723684210526 278.10301758811636,397.0723684210526 294.10301758811636,389.0723684210526 246,389.0723684210526" fill="#484F58"/>
-  <polygon points="230,417 278.10301758811636,417 278.10301758811636,397.0723684210526 230,397.0723684210526" fill="#30363D"/>
+  <polygon points="278.10172386732313,418 278.10172386732313,398.18709677419355 294.10172386732313,390.18709677419355 294.10172386732313,410" fill="#21262D"/>
+  <polygon points="230,398.18709677419355 278.10172386732313,398.18709677419355 294.10172386732313,390.18709677419355 246,390.18709677419355" fill="#484F58"/>
+  <polygon points="230,418 278.10172386732313,418 278.10172386732313,398.18709677419355 230,398.18709677419355" fill="#30363D"/>
     <g class="win w18">
     </g>
   </g>
-  <text x="230" y="443" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#19  Maeker — 17 commits on the default branch · 415.0 kB · 0 stars · pushed 27 Jun 2026 (dormant)</title>Maeker</text>
-  <text x="230" y="456" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#19  Maeker — 17 commits on the default branch · 415.0 kB · 0 stars · pushed 27 Jun 2026 (dormant)</title>○ 17</text>
+  <text x="230" y="444" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#19  Maeker — 17 commits on the default branch · 415.0 kB · 0 stars · pushed 27 Jun 2026 (dormant)</title>Maeker</text>
+  <text x="230" y="457" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#19  Maeker — 17 commits on the default branch · 415.0 kB · 0 stars · pushed 27 Jun 2026 (dormant)</title>○ 17</text>
   <g>
     <title>#20  ai-router-setup — 16 commits on the default branch · 117.0 kB · 0 stars · pushed 1 Nov 2026 (dormant)</title>
-  <polygon points="382.1166364167396,417 382.1166364167396,397.42105263157896 398.1166364167396,389.42105263157896 398.1166364167396,409" fill="#21262D"/>
-  <polygon points="335,397.42105263157896 382.1166364167396,397.42105263157896 398.1166364167396,389.42105263157896 351,389.42105263157896" fill="#484F58"/>
-  <polygon points="335,417 382.1166364167396,417 382.1166364167396,397.42105263157896 335,397.42105263157896" fill="#30363D"/>
+  <polygon points="382.1159494915522,418 382.1159494915522,398.5290322580645 398.1159494915522,390.5290322580645 398.1159494915522,410" fill="#21262D"/>
+  <polygon points="335,398.5290322580645 382.1159494915522,398.5290322580645 398.1159494915522,390.5290322580645 351,390.5290322580645" fill="#484F58"/>
+  <polygon points="335,418 382.1159494915522,418 382.1159494915522,398.5290322580645 335,398.5290322580645" fill="#30363D"/>
     <g class="win w19">
     </g>
   </g>
-  <text x="335" y="443" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#20  ai-router-setup — 16 commits on the default branch · 117.0 kB · 0 stars · pushed 1 Nov 2026 (dormant)</title>ai-router-setup</text>
-  <text x="335" y="456" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#20  ai-router-setup — 16 commits on the default branch · 117.0 kB · 0 stars · pushed 1 Nov 2026 (dormant)</title>○ 16</text>
+  <text x="335" y="444" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#20  ai-router-setup — 16 commits on the default branch · 117.0 kB · 0 stars · pushed 1 Nov 2026 (dormant)</title>ai-router-setup</text>
+  <text x="335" y="457" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#20  ai-router-setup — 16 commits on the default branch · 117.0 kB · 0 stars · pushed 1 Nov 2026 (dormant)</title>○ 16</text>
   <g>
     <title>#21  grti — 15 commits on the default branch · 418.0 kB · 0 stars · pushed 5 Apr 2026 (dormant) · private</title>
-  <polygon points="488.1106051687046,417 488.1106051687046,397.76973684210526 504.1106051687046,389.76973684210526 504.1106051687046,409" fill="#21262D"/>
-  <polygon points="440,397.76973684210526 488.1106051687046,397.76973684210526 504.1106051687046,389.76973684210526 456,389.76973684210526" fill="#484F58"/>
-  <polygon points="440,417 488.1106051687046,417 488.1106051687046,397.76973684210526 440,397.76973684210526" fill="#30363D"/>
+  <polygon points="488.1093067802325,418 488.1093067802325,398.8709677419355 504.1093067802325,390.8709677419355 504.1093067802325,410" fill="#21262D"/>
+  <polygon points="440,398.8709677419355 488.1093067802325,398.8709677419355 504.1093067802325,390.8709677419355 456,390.8709677419355" fill="#484F58"/>
+  <polygon points="440,418 488.1093067802325,418 488.1093067802325,398.8709677419355 440,398.8709677419355" fill="#30363D"/>
     <g class="win w20">
     </g>
   </g>
-  <text x="440" y="443" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#21  grti — 15 commits on the default branch · 418.0 kB · 0 stars · pushed 5 Apr 2026 (dormant) · private</title>grti</text>
-  <text x="440" y="456" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#21  grti — 15 commits on the default branch · 418.0 kB · 0 stars · pushed 5 Apr 2026 (dormant) · private</title>○ 15 · private</text>
+  <text x="440" y="444" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#21  grti — 15 commits on the default branch · 418.0 kB · 0 stars · pushed 5 Apr 2026 (dormant) · private</title>grti</text>
+  <text x="440" y="457" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#21  grti — 15 commits on the default branch · 418.0 kB · 0 stars · pushed 5 Apr 2026 (dormant) · private</title>○ 15 · private</text>
   <g>
     <title>#22  tbot — 13 commits on the default branch · 3.7 MB · 1 star · pushed 13 Sep 2026 (dormant)</title>
-  <polygon points="597.3754258766674,417 597.3754258766674,398.4671052631579 613.3754258766674,390.4671052631579 613.3754258766674,409" fill="#21262D"/>
-  <polygon points="545,398.4671052631579 597.3754258766674,398.4671052631579 613.3754258766674,390.4671052631579 561,390.4671052631579" fill="#484F58"/>
-  <polygon points="545,417 597.3754258766674,417 597.3754258766674,398.4671052631579 545,398.4671052631579" fill="#30363D"/>
+  <polygon points="597.3715038833046,418 597.3715038833046,399.5548387096774 613.3715038833046,391.5548387096774 613.3715038833046,410" fill="#21262D"/>
+  <polygon points="545,399.5548387096774 597.3715038833046,399.5548387096774 613.3715038833046,391.5548387096774 561,391.5548387096774" fill="#484F58"/>
+  <polygon points="545,418 597.3715038833046,418 597.3715038833046,399.5548387096774 545,399.5548387096774" fill="#30363D"/>
     <g class="win w21">
     </g>
   </g>
-  <polygon points="566.8377129383337,378.4671052631579 567.7358488038366,381.230927295753 570.6419390035143,381.23103728565815 568.2909272952327,382.93928323056286 569.1888539475035,385.7031732406577 566.8377129383337,383.99510526315794 564.4865719291638,385.7031732406577 565.3844985814346,382.93928323056286 563.033486873153,381.23103728565815 565.9395770728307,381.230927295753" fill="#3FB950"/>
-  <text x="573.8377129383337" y="385.8671052631579" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#22  tbot — 13 commits on the default branch · 3.7 MB · 1 star · pushed 13 Sep 2026 (dormant)</title>1</text>
-  <text x="545" y="443" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#22  tbot — 13 commits on the default branch · 3.7 MB · 1 star · pushed 13 Sep 2026 (dormant)</title>tbot</text>
-  <text x="545" y="456" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#22  tbot — 13 commits on the default branch · 3.7 MB · 1 star · pushed 13 Sep 2026 (dormant)</title>○ 13</text>
+  <polygon points="566.8357519416522,379.5548387096774 567.7338878071552,382.3186607422725 570.6399780068328,382.31877073217765 568.2889662985513,384.0270166770824 569.1868929508221,386.7909066871772 566.8357519416522,385.08283870967745 564.4846109324824,386.7909066871772 565.3825375847532,384.0270166770824 563.0315258764716,382.31877073217765 565.9376160761493,382.3186607422725" fill="#3FB950"/>
+  <text x="573.8357519416522" y="386.9548387096774" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#22  tbot — 13 commits on the default branch · 3.7 MB · 1 star · pushed 13 Sep 2026 (dormant)</title>1</text>
+  <text x="545" y="444" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#22  tbot — 13 commits on the default branch · 3.7 MB · 1 star · pushed 13 Sep 2026 (dormant)</title>tbot</text>
+  <text x="545" y="457" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#22  tbot — 13 commits on the default branch · 3.7 MB · 1 star · pushed 13 Sep 2026 (dormant)</title>○ 13</text>
   <g>
     <title>#23  TT — 12 commits on the default branch · 18.0 kB · 0 stars · pushed 23 Nov 2026 (occupied)</title>
-  <polygon points="696.437980836811,417 696.437980836811,398.8157894736842 712.437980836811,390.8157894736842 712.437980836811,409" fill="#116329"/>
-  <polygon points="650,398.8157894736842 696.437980836811,398.8157894736842 712.437980836811,390.8157894736842 666,390.8157894736842" fill="#3FB950"/>
-  <polygon points="650,417 696.437980836811,417 696.437980836811,398.8157894736842 650,398.8157894736842" fill="#1A7F37"/>
+  <polygon points="696.4377114025853,418 696.4377114025853,399.89677419354837 712.4377114025853,391.89677419354837 712.4377114025853,410" fill="#116329"/>
+  <polygon points="650,399.89677419354837 696.4377114025853,399.89677419354837 712.4377114025853,391.89677419354837 666,391.89677419354837" fill="#3FB950"/>
+  <polygon points="650,418 696.4377114025853,418 696.4377114025853,399.89677419354837 650,399.89677419354837" fill="#1A7F37"/>
     <g class="win w22">
     </g>
   </g>
-  <text x="650" y="443" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#23  TT — 12 commits on the default branch · 18.0 kB · 0 stars · pushed 23 Nov 2026 (occupied)</title>TT</text>
-  <text x="650" y="456" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#23  TT — 12 commits on the default branch · 18.0 kB · 0 stars · pushed 23 Nov 2026 (occupied)</title>● 12</text>
+  <text x="650" y="444" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#23  TT — 12 commits on the default branch · 18.0 kB · 0 stars · pushed 23 Nov 2026 (occupied)</title>TT</text>
+  <text x="650" y="457" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#23  TT — 12 commits on the default branch · 18.0 kB · 0 stars · pushed 23 Nov 2026 (occupied)</title>● 12</text>
   <g>
     <title>#24  campusflow-next — 10 commits on the default branch · 154.0 kB · 0 stars · pushed 20 Oct 2026 (dormant)</title>
-  <polygon points="802.2810887484591,417 802.2810887484591,399.5131578947368 818.2810887484591,391.5131578947368 818.2810887484591,409" fill="#21262D"/>
-  <polygon points="755,399.5131578947368 802.2810887484591,399.5131578947368 818.2810887484591,391.5131578947368 771,391.5131578947368" fill="#484F58"/>
-  <polygon points="755,417 802.2810887484591,417 802.2810887484591,399.5131578947368 755,399.5131578947368" fill="#30363D"/>
+  <polygon points="802.2803006565471,418 802.2803006565471,400.5806451612903 818.2803006565471,392.5806451612903 818.2803006565471,410" fill="#21262D"/>
+  <polygon points="755,400.5806451612903 802.2803006565471,400.5806451612903 818.2803006565471,392.5806451612903 771,392.5806451612903" fill="#484F58"/>
+  <polygon points="755,418 802.2803006565471,418 802.2803006565471,400.5806451612903 755,400.5806451612903" fill="#30363D"/>
     <g class="win w23">
     </g>
   </g>
-  <text x="755" y="443" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#24  campusflow-next — 10 commits on the default branch · 154.0 kB · 0 stars · pushed 20 Oct 2026 (dormant)</title>campusflow-next</text>
-  <text x="755" y="456" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#24  campusflow-next — 10 commits on the default branch · 154.0 kB · 0 stars · pushed 20 Oct 2026 (dormant)</title>○ 10</text>
-  <polygon points="20,519 36,511 607.9738988652097,511 607.9738988652097,519" fill="#161B22"/>
-  <rect x="20" y="519" width="587.9738988652097" height="9" rx="0" fill="#161B22"/>
-  <line x1="20" y1="519" x2="607.9738988652097" y2="519" stroke="#30363D" stroke-width="1"/>
+  <text x="755" y="444" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#24  campusflow-next — 10 commits on the default branch · 154.0 kB · 0 stars · pushed 20 Oct 2026 (dormant)</title>campusflow-next</text>
+  <text x="755" y="457" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#24  campusflow-next — 10 commits on the default branch · 154.0 kB · 0 stars · pushed 20 Oct 2026 (dormant)</title>○ 10</text>
+  <polygon points="20,520 36,512 607.9732997483884,512 607.9732997483884,520" fill="#161B22"/>
+  <rect x="20" y="520" width="587.9732997483884" height="9" rx="0" fill="#161B22"/>
+  <line x1="20" y1="520" x2="607.9732997483884" y2="520" stroke="#30363D" stroke-width="1"/>
   <g>
     <title>#25  typescript-study — 10 commits on the default branch · 447.0 kB · 0 stars · pushed 27 Sep 2026 (dormant)</title>
-  <polygon points="68.18259229658376,519 68.18259229658376,501.5131578947368 84.18259229658376,493.5131578947368 84.18259229658376,511" fill="#21262D"/>
-  <polygon points="20,501.5131578947368 68.18259229658376,501.5131578947368 84.18259229658376,493.5131578947368 36,493.5131578947368" fill="#484F58"/>
-  <polygon points="20,519 68.18259229658376,519 68.18259229658376,501.5131578947368 20,501.5131578947368" fill="#30363D"/>
+  <polygon points="68.18124962353471,520 68.18124962353471,502.5806451612903 84.18124962353471,494.5806451612903 84.18124962353471,512" fill="#21262D"/>
+  <polygon points="20,502.5806451612903 68.18124962353471,502.5806451612903 84.18124962353471,494.5806451612903 36,494.5806451612903" fill="#484F58"/>
+  <polygon points="20,520 68.18124962353471,520 68.18124962353471,502.5806451612903 20,502.5806451612903" fill="#30363D"/>
     <g class="win w24">
     </g>
   </g>
-  <text x="20" y="545" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#25  typescript-study — 10 commits on the default branch · 447.0 kB · 0 stars · pushed 27 Sep 2026 (dormant)</title>typescript-study</text>
-  <text x="20" y="558" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#25  typescript-study — 10 commits on the default branch · 447.0 kB · 0 stars · pushed 27 Sep 2026 (dormant)</title>○ 10</text>
+  <text x="20" y="546" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#25  typescript-study — 10 commits on the default branch · 447.0 kB · 0 stars · pushed 27 Sep 2026 (dormant)</title>typescript-study</text>
+  <text x="20" y="559" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#25  typescript-study — 10 commits on the default branch · 447.0 kB · 0 stars · pushed 27 Sep 2026 (dormant)</title>○ 10</text>
   <g>
     <title>#26  outreach — 8 commits on the default branch · 5.1 MB · 0 stars · pushed 4 Aug 2026 (dormant) · private</title>
-  <polygon points="178.44352695127264,519 178.44352695127264,502.2105263157895 194.44352695127264,494.2105263157895 194.44352695127264,511" fill="#21262D"/>
-  <polygon points="125,502.2105263157895 178.44352695127264,502.2105263157895 194.44352695127264,494.2105263157895 141,494.2105263157895" fill="#484F58"/>
-  <polygon points="125,519 178.44352695127264,519 178.44352695127264,502.2105263157895 125,502.2105263157895" fill="#30363D"/>
+  <polygon points="178.43894789038114,520 178.43894789038114,503.26451612903224 194.43894789038114,495.26451612903224 194.43894789038114,512" fill="#21262D"/>
+  <polygon points="125,503.26451612903224 178.43894789038114,503.26451612903224 194.43894789038114,495.26451612903224 141,495.26451612903224" fill="#484F58"/>
+  <polygon points="125,520 178.43894789038114,520 178.43894789038114,503.26451612903224 125,503.26451612903224" fill="#30363D"/>
     <g class="win w25">
     </g>
   </g>
-  <text x="125" y="545" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#26  outreach — 8 commits on the default branch · 5.1 MB · 0 stars · pushed 4 Aug 2026 (dormant) · private</title>outreach</text>
-  <text x="125" y="558" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#26  outreach — 8 commits on the default branch · 5.1 MB · 0 stars · pushed 4 Aug 2026 (dormant) · private</title>○ 8 · private</text>
+  <text x="125" y="546" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#26  outreach — 8 commits on the default branch · 5.1 MB · 0 stars · pushed 4 Aug 2026 (dormant) · private</title>outreach</text>
+  <text x="125" y="559" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#26  outreach — 8 commits on the default branch · 5.1 MB · 0 stars · pushed 4 Aug 2026 (dormant) · private</title>○ 8 · private</text>
   <g>
     <title>#27  COR-BOT — 5 commits on the default branch · 107.0 kB · 0 stars · pushed 14 Jul 2025 (dormant)</title>
-  <polygon points="277.0678512129835,519 277.0678512129835,503.25657894736844 293.0678512129835,495.25657894736844 293.0678512129835,511" fill="#21262D"/>
-  <polygon points="230,503.25657894736844 277.0678512129835,503.25657894736844 293.0678512129835,495.25657894736844 246,495.25657894736844" fill="#484F58"/>
-  <polygon points="230,519 277.0678512129835,519 277.0678512129835,503.25657894736844 230,503.25657894736844" fill="#30363D"/>
+  <polygon points="277.067194299163,520 277.067194299163,504.2903225806452 293.067194299163,496.2903225806452 293.067194299163,512" fill="#21262D"/>
+  <polygon points="230,504.2903225806452 277.067194299163,504.2903225806452 293.067194299163,496.2903225806452 246,496.2903225806452" fill="#484F58"/>
+  <polygon points="230,520 277.067194299163,520 277.067194299163,504.2903225806452 230,504.2903225806452" fill="#30363D"/>
     <g class="win w26">
     </g>
   </g>
-  <text x="230" y="545" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#27  COR-BOT — 5 commits on the default branch · 107.0 kB · 0 stars · pushed 14 Jul 2025 (dormant)</title>COR-BOT</text>
-  <text x="230" y="558" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#27  COR-BOT — 5 commits on the default branch · 107.0 kB · 0 stars · pushed 14 Jul 2025 (dormant)</title>○ 5</text>
+  <text x="230" y="546" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#27  COR-BOT — 5 commits on the default branch · 107.0 kB · 0 stars · pushed 14 Jul 2025 (dormant)</title>COR-BOT</text>
+  <text x="230" y="559" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#27  COR-BOT — 5 commits on the default branch · 107.0 kB · 0 stars · pushed 14 Jul 2025 (dormant)</title>○ 5</text>
   <g>
     <title>#28  javascript-study — 5 commits on the default branch · 314.0 kB · 0 stars · pushed 6 Nov 2026 (occupied)</title>
-  <polygon points="382.8292947185535,519 382.8292947185535,503.25657894736844 398.8292947185535,495.25657894736844 398.8292947185535,511" fill="#116329"/>
-  <polygon points="335,503.25657894736844 382.8292947185535,503.25657894736844 398.8292947185535,495.25657894736844 351,495.25657894736844" fill="#3FB950"/>
-  <polygon points="335,519 382.8292947185535,519 382.8292947185535,503.25657894736844 335,503.25657894736844" fill="#1A7F37"/>
+  <polygon points="382.8281693848294,520 382.8281693848294,504.2903225806452 398.8281693848294,496.2903225806452 398.8281693848294,512" fill="#116329"/>
+  <polygon points="335,504.2903225806452 382.8281693848294,504.2903225806452 398.8281693848294,496.2903225806452 351,496.2903225806452" fill="#3FB950"/>
+  <polygon points="335,520 382.8281693848294,520 382.8281693848294,504.2903225806452 335,504.2903225806452" fill="#1A7F37"/>
     <g class="win w27">
     </g>
   </g>
-  <text x="335" y="545" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#28  javascript-study — 5 commits on the default branch · 314.0 kB · 0 stars · pushed 6 Nov 2026 (occupied)</title>javascript-study</text>
-  <text x="335" y="558" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#28  javascript-study — 5 commits on the default branch · 314.0 kB · 0 stars · pushed 6 Nov 2026 (occupied)</title>● 5</text>
+  <text x="335" y="546" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#E6EDF3"><title>#28  javascript-study — 5 commits on the default branch · 314.0 kB · 0 stars · pushed 6 Nov 2026 (occupied)</title>javascript-study</text>
+  <text x="335" y="559" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#28  javascript-study — 5 commits on the default branch · 314.0 kB · 0 stars · pushed 6 Nov 2026 (occupied)</title>● 5</text>
   <g>
     <title>#29  NEW-Cove — 4 commits on the default branch · 295.0 kB · 0 stars · pushed 2 Dec 2025 (dormant) · private</title>
-  <polygon points="487.7730862603106,519 487.7730862603106,503.60526315789474 503.7730862603106,495.60526315789474 503.7730862603106,511" fill="#21262D"/>
-  <polygon points="440,503.60526315789474 487.7730862603106,503.60526315789474 503.7730862603106,495.60526315789474 456,495.60526315789474" fill="#484F58"/>
-  <polygon points="440,519 487.7730862603106,519 487.7730862603106,503.60526315789474 440,503.60526315789474" fill="#30363D"/>
+  <polygon points="487.7719955045432,520 487.7719955045432,504.6322580645161 503.7719955045432,496.6322580645161 503.7719955045432,512" fill="#21262D"/>
+  <polygon points="440,504.6322580645161 487.7719955045432,504.6322580645161 503.7719955045432,496.6322580645161 456,496.6322580645161" fill="#484F58"/>
+  <polygon points="440,520 487.7719955045432,520 487.7719955045432,504.6322580645161 440,504.6322580645161" fill="#30363D"/>
     <g class="win w28">
     </g>
   </g>
-  <text x="440" y="545" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#29  NEW-Cove — 4 commits on the default branch · 295.0 kB · 0 stars · pushed 2 Dec 2025 (dormant) · private</title>NEW-Cove</text>
-  <text x="440" y="558" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#29  NEW-Cove — 4 commits on the default branch · 295.0 kB · 0 stars · pushed 2 Dec 2025 (dormant) · private</title>○ 4 · private</text>
+  <text x="440" y="546" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#29  NEW-Cove — 4 commits on the default branch · 295.0 kB · 0 stars · pushed 2 Dec 2025 (dormant) · private</title>NEW-Cove</text>
+  <text x="440" y="559" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#29  NEW-Cove — 4 commits on the default branch · 295.0 kB · 0 stars · pushed 2 Dec 2025 (dormant) · private</title>○ 4 · private</text>
   <g>
     <title>#30  NaijaBoard — 4 commits on the default branch · 89.0 kB · 0 stars · pushed 11 Aug 2026 (dormant) · private</title>
-  <polygon points="591.9738988652097,519 591.9738988652097,503.60526315789474 607.9738988652097,495.60526315789474 607.9738988652097,511" fill="#21262D"/>
-  <polygon points="545,503.60526315789474 591.9738988652097,503.60526315789474 607.9738988652097,495.60526315789474 561,495.60526315789474" fill="#484F58"/>
-  <polygon points="545,519 591.9738988652097,519 591.9738988652097,503.60526315789474 545,503.60526315789474" fill="#30363D"/>
+  <polygon points="591.9732997483884,520 591.9732997483884,504.6322580645161 607.9732997483884,496.6322580645161 607.9732997483884,512" fill="#21262D"/>
+  <polygon points="545,504.6322580645161 591.9732997483884,504.6322580645161 607.9732997483884,496.6322580645161 561,496.6322580645161" fill="#484F58"/>
+  <polygon points="545,520 591.9732997483884,520 591.9732997483884,504.6322580645161 545,504.6322580645161" fill="#30363D"/>
     <g class="win w29">
     </g>
   </g>
-  <text x="545" y="545" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#30  NaijaBoard — 4 commits on the default branch · 89.0 kB · 0 stars · pushed 11 Aug 2026 (dormant) · private</title>NaijaBoard</text>
-  <text x="545" y="558" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#30  NaijaBoard — 4 commits on the default branch · 89.0 kB · 0 stars · pushed 11 Aug 2026 (dormant) · private</title>○ 4 · private</text>
-  <rect x="20" y="573" width="9" height="9" rx="2" fill="#3FB950"/>
-  <rect x="22" y="575" width="5" height="5" rx="1" fill="#7EE787"/>
-  <text x="35" y="580" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">●  12 repos occupied — pushed in the last 30 days</text>
-  <rect x="347.3" y="573" width="9" height="9" rx="2" fill="#484F58"/>
-  <rect x="349.3" y="575" width="5" height="5" rx="1" fill="#0D1117"/>
-  <text x="362.3" y="580" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">○  18 repos dormant</text>
-  <text x="20" y="612" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">height = commits on the default branch  ·  footprint = repo size  ·  star = stargazers  ·  one scale across every row</text>
+  <text x="545" y="546" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="500" fill="#8B949E"><title>#30  NaijaBoard — 4 commits on the default branch · 89.0 kB · 0 stars · pushed 11 Aug 2026 (dormant) · private</title>NaijaBoard</text>
+  <text x="545" y="559" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681"><title>#30  NaijaBoard — 4 commits on the default branch · 89.0 kB · 0 stars · pushed 11 Aug 2026 (dormant) · private</title>○ 4 · private</text>
+  <rect x="20" y="574" width="9" height="9" rx="2" fill="#3FB950"/>
+  <rect x="22" y="576" width="5" height="5" rx="1" fill="#7EE787"/>
+  <text x="35" y="581" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">●  12 repos occupied — pushed in the last 30 days</text>
+  <rect x="347.3" y="574" width="9" height="9" rx="2" fill="#484F58"/>
+  <rect x="349.3" y="576" width="5" height="5" rx="1" fill="#0D1117"/>
+  <text x="362.3" y="581" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">○  18 repos dormant</text>
+  <text x="20" y="613" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">height = commits on the default branch  ·  footprint = repo size  ·  star = stargazers  ·  one scale across every row</text>
 </svg>
