@@ -18,82 +18,82 @@
   <text x="442" y="52" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681" text-anchor="end">move</text>
   <text x="18" y="88.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="400" fill="#E6EDF3">HTML</text>
   <rect x="122" y="84" width="258" height="2" rx="1" fill="#161B22"/>
-  <rect x="186.65569453587887" y="83.5" width="128.17906517445692" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
+  <rect x="187.03679369250986" y="83.5" width="127.41787122207629" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
   <g>
-    <title>HTML: 11.4% then, 34.1% now (▲ 22.6 pt over 30d)</title>
-  <circle cx="186.65569453587887" cy="85" r="4.5" fill="#0D1117"/>
-  <circle cx="186.65569453587887" cy="85" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
-  <circle cx="314.8347597103358" cy="85" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
+    <title>HTML: 11.5% then, 34.1% now (▲ 22.6 pt over 30d)</title>
+  <circle cx="187.03679369250986" cy="85" r="4.5" fill="#0D1117"/>
+  <circle cx="187.03679369250986" cy="85" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
+  <circle cx="314.45466491458615" cy="85" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
   </g>
   <text x="442" y="88.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">▲ 22.6 pt</text>
   <text x="18" y="114.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="400" fill="#E6EDF3">Python</text>
   <rect x="122" y="110" width="258" height="2" rx="1" fill="#161B22"/>
-  <rect x="321.2323897300856" y="109.5" width="58.76761026991443" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
+  <rect x="320.8396846254928" y="109.5" width="59.160315374507206" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
   <g>
-    <title>Python: 45.6% then, 35.2% now (▼ 10.4 pt over 30d)</title>
+    <title>Python: 45.7% then, 35.2% now (▼ 10.5 pt over 30d)</title>
   <circle cx="380" cy="111" r="4.5" fill="#0D1117"/>
   <circle cx="380" cy="111" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
-  <circle cx="321.2323897300856" cy="111" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
+  <circle cx="320.8396846254928" cy="111" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
   </g>
-  <text x="442" y="114.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">▼ 10.4 pt</text>
+  <text x="442" y="114.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">▼ 10.5 pt</text>
   <text x="18" y="140.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="400" fill="#E6EDF3">TypeScript</text>
   <rect x="122" y="136" width="258" height="2" rx="1" fill="#161B22"/>
-  <rect x="249.04674127715606" y="135.5" width="57.012508229098046" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
+  <rect x="248.79632063074905" y="135.5" width="56.33508541392905" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
   <g>
-    <title>TypeScript: 32.5% then, 22.4% now (▼ 10.1 pt over 30d)</title>
-  <circle cx="306.0592495062541" cy="137" r="4.5" fill="#0D1117"/>
-  <circle cx="306.0592495062541" cy="137" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
-  <circle cx="249.04674127715606" cy="137" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
+    <title>TypeScript: 32.4% then, 22.4% now (▼ 10.0 pt over 30d)</title>
+  <circle cx="305.1314060446781" cy="137" r="4.5" fill="#0D1117"/>
+  <circle cx="305.1314060446781" cy="137" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
+  <circle cx="248.79632063074905" cy="137" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
   </g>
-  <text x="442" y="140.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">▼ 10.1 pt</text>
+  <text x="442" y="140.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">▼ 10.0 pt</text>
   <text x="18" y="166.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="400" fill="#E6EDF3">Go</text>
   <rect x="122" y="162" width="258" height="2" rx="1" fill="#161B22"/>
-  <rect x="133.7761685319289" y="161.5" width="7.926267281105993" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
+  <rect x="133.75295663600525" y="161.5" width="7.741130091984246" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
   <g>
     <title>Go: 3.5% then, 2.1% now (▼ 1.4 pt over 30d)</title>
-  <circle cx="141.7024358130349" cy="163" r="4.5" fill="#0D1117"/>
-  <circle cx="141.7024358130349" cy="163" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
-  <circle cx="133.7761685319289" cy="163" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
+  <circle cx="141.4940867279895" cy="163" r="4.5" fill="#0D1117"/>
+  <circle cx="141.4940867279895" cy="163" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
+  <circle cx="133.75295663600525" cy="163" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
   </g>
   <text x="442" y="166.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">▼ 1.4 pt</text>
   <text x="18" y="192.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="400" fill="#E6EDF3">PowerShell</text>
   <rect x="122" y="188" width="258" height="2" rx="1" fill="#161B22"/>
-  <rect x="129.6431863067808" y="187.5" width="7.473337722185647" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
+  <rect x="129.57161629434955" y="187.5" width="7.515111695137961" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
   <g>
-    <title>PowerShell: 1.4% then, 2.7% now (▲ 1.3 pt over 30d)</title>
-  <circle cx="129.6431863067808" cy="189" r="4.5" fill="#0D1117"/>
-  <circle cx="129.6431863067808" cy="189" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
-  <circle cx="137.11652402896644" cy="189" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
+    <title>PowerShell: 1.3% then, 2.7% now (▲ 1.3 pt over 30d)</title>
+  <circle cx="129.57161629434955" cy="189" r="4.5" fill="#0D1117"/>
+  <circle cx="129.57161629434955" cy="189" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
+  <circle cx="137.0867279894875" cy="189" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
   </g>
   <text x="442" y="192.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">▲ 1.3 pt</text>
   <text x="18" y="218.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="400" fill="#E6EDF3">JavaScript</text>
   <rect x="122" y="214" width="258" height="2" rx="1" fill="#161B22"/>
-  <rect x="131.1152073732719" y="213.5" width="5.661619486504293" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
+  <rect x="131.09724047306176" y="213.5" width="5.53745072273324" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
   <g>
     <title>JavaScript: 2.6% then, 1.6% now (▼ 1.0 pt over 30d)</title>
-  <circle cx="136.77682685977618" cy="215" r="4.5" fill="#0D1117"/>
-  <circle cx="136.77682685977618" cy="215" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
-  <circle cx="131.1152073732719" cy="215" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
+  <circle cx="136.634691195795" cy="215" r="4.5" fill="#0D1117"/>
+  <circle cx="136.634691195795" cy="215" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
+  <circle cx="131.09724047306176" cy="215" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
   </g>
   <text x="442" y="218.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">▼ 1.0 pt</text>
   <text x="18" y="244.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="400" fill="#E6EDF3">Shell</text>
   <rect x="122" y="240" width="258" height="2" rx="1" fill="#161B22"/>
-  <rect x="128.56747860434496" y="239.5" width="4.585911784068486" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
+  <rect x="128.5545335085414" y="239.5" width="4.463863337713519" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
   <g>
-    <title>Shell: 2.0% then, 1.2% now (▼ 0.8 pt over 30d)</title>
-  <circle cx="133.15339038841344" cy="241" r="4.5" fill="#0D1117"/>
-  <circle cx="133.15339038841344" cy="241" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
-  <circle cx="128.56747860434496" cy="241" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
+    <title>Shell: 1.9% then, 1.2% now (▼ 0.8 pt over 30d)</title>
+  <circle cx="133.01839684625492" cy="241" r="4.5" fill="#0D1117"/>
+  <circle cx="133.01839684625492" cy="241" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
+  <circle cx="128.5545335085414" cy="241" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
   </g>
   <text x="442" y="244.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">▼ 0.8 pt</text>
   <text x="18" y="270.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="400" fill="#E6EDF3">CSS</text>
   <rect x="122" y="266" width="258" height="2" rx="1" fill="#161B22"/>
-  <rect x="125.00065832784726" y="265.5" width="1.075707702435821" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
+  <rect x="124.99474375821288" y="265.5" width="1.0170827858081424" height="3" rx="1.5" fill="#1A7F37" class="dr"/>
   <g>
     <title>CSS: 0.7% then, 0.5% now (▼ 0.2 pt over 30d)</title>
-  <circle cx="126.07636603028308" cy="267" r="4.5" fill="#0D1117"/>
-  <circle cx="126.07636603028308" cy="267" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
-  <circle cx="125.00065832784726" cy="267" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
+  <circle cx="126.01182654402102" cy="267" r="4.5" fill="#0D1117"/>
+  <circle cx="126.01182654402102" cy="267" r="4.5" fill="none" stroke="#8B949E" stroke-width="1.5"/>
+  <circle cx="124.99474375821288" cy="267" r="4.5" fill="#3FB950" stroke="#0D1117" stroke-width="2" class="dr"/>
   </g>
   <text x="442" y="270.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">▼ 0.2 pt</text>
   <text x="18" y="303" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">hollow = 30 days ago  ·  filled = today  ·  8 more in the table below</text>
