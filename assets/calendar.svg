@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="749" height="199" viewBox="0 0 749 199" role="img" aria-labelledby="t d">
   <title id="t">Contribution calendar</title>
-  <desc id="d">2,318 contributions over 53 weeks, one cell per day. Busiest day was 30 October 2026 with 90 contributions. 198 days were quiet. Shading runs in four bands by daily count: 1–2, 3–9, 10–18 and 19+.</desc>
+  <desc id="d">2,324 contributions over 53 weeks, one cell per day. Busiest day was 30 October 2026 with 90 contributions. 198 days were quiet. Shading runs in four bands by daily count: 1–3, 4–9, 10–18 and 19+.</desc>
   <style>
     @media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
     .hc{animation:heat 800ms ease-out}
@@ -65,7 +65,7 @@
   <circle cx="16" cy="15" r="4" fill="#FF5F57" opacity="0.85"/>
   <circle cx="32" cy="15" r="4" fill="#FEBC2E" opacity="0.85"/>
   <circle cx="48" cy="15" r="4" fill="#28C840" opacity="0.85"/>
-  <text x="72" y="19.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="400" fill="#6E7681">~/calendar  ·  2,318 contributions in 53 weeks</text>
+  <text x="72" y="19.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="400" fill="#6E7681">~/calendar  ·  2,324 contributions in 53 weeks</text>
   <text x="44" y="44" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">Dec</text>
   <text x="70" y="44" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">Jan</text>
   <text x="122" y="44" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">Feb</text>
@@ -688,7 +688,7 @@
   </g>
   <g class="hc hw21">
     <title>Thu 21 May 2026 — 3 contributions</title>
-  <rect x="317" y="104" width="11" height="11" rx="2" fill="#2EA043"/>
+  <rect x="317" y="104" width="11" height="11" rx="2" fill="#116329"/>
   </g>
   <g class="hc hw21">
     <title>Fri 22 May 2026 — 1 contribution</title>
@@ -856,7 +856,7 @@
   </g>
   <g class="hc hw27">
     <title>Thu 2 Jul 2026 — 3 contributions</title>
-  <rect x="395" y="104" width="11" height="11" rx="2" fill="#2EA043"/>
+  <rect x="395" y="104" width="11" height="11" rx="2" fill="#116329"/>
   </g>
   <g class="hc hw27">
     <title>Fri 3 Jul 2026 — 0 contributions</title>
@@ -972,7 +972,7 @@
   </g>
   <g class="hc hw31">
     <title>Fri 31 Jul 2026 — 3 contributions</title>
-  <rect x="447" y="117" width="11" height="11" rx="2" fill="#2EA043"/>
+  <rect x="447" y="117" width="11" height="11" rx="2" fill="#116329"/>
   </g>
   <g class="hc hw31">
     <title>Sat 1 Aug 2026 — 0 contributions</title>
@@ -1120,7 +1120,7 @@
   </g>
   <g class="hc hw37">
     <title>Sun 6 Sep 2026 — 3 contributions</title>
-  <rect x="525" y="52" width="11" height="11" rx="2" fill="#2EA043"/>
+  <rect x="525" y="52" width="11" height="11" rx="2" fill="#116329"/>
   </g>
   <g class="hc hw37">
     <title>Mon 7 Sep 2026 — 0 contributions</title>
@@ -1236,7 +1236,7 @@
   </g>
   <g class="hc hw41">
     <title>Mon 5 Oct 2026 — 3 contributions</title>
-  <rect x="577" y="65" width="11" height="11" rx="2" fill="#2EA043"/>
+  <rect x="577" y="65" width="11" height="11" rx="2" fill="#116329"/>
   </g>
   <g class="hc hw41">
     <title>Tue 6 Oct 2026 — 9 contributions</title>
@@ -1460,7 +1460,7 @@
   </g>
   <g class="hc hw49">
     <title>Mon 30 Nov 2026 — 3 contributions</title>
-  <rect x="681" y="65" width="11" height="11" rx="2" fill="#2EA043"/>
+  <rect x="681" y="65" width="11" height="11" rx="2" fill="#116329"/>
   </g>
   <g class="hc hw49">
     <title>Tue 1 Dec 2026 — 1 contribution</title>
@@ -1543,16 +1543,20 @@
   <rect x="720" y="52" width="11" height="11" rx="2" fill="#2EA043"/>
   </g>
   <g class="hc hw52">
-    <title>Mon 21 Dec 2026 — 2 contributions</title>
-  <rect x="720" y="65" width="11" height="11" rx="2" fill="#116329"/>
+    <title>Mon 21 Dec 2026 — 6 contributions</title>
+  <rect x="720" y="65" width="11" height="11" rx="2" fill="#2EA043"/>
+  </g>
+  <g class="hc hw52">
+    <title>Tue 22 Dec 2026 — 2 contributions</title>
+  <rect x="720" y="78" width="11" height="11" rx="2" fill="#116329"/>
   </g>
   <text x="44" y="169" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#6E7681">per day</text>
   <rect x="93.9" y="161" width="9" height="9" rx="2" fill="#21262D"/>
   <text x="106.9" y="169" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">0</text>
   <rect x="124.60000000000001" y="161" width="9" height="9" rx="2" fill="#116329"/>
-  <text x="137.60000000000002" y="169" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">1–2</text>
+  <text x="137.60000000000002" y="169" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">1–3</text>
   <rect x="166.7" y="161" width="9" height="9" rx="2" fill="#2EA043"/>
-  <text x="179.7" y="169" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">3–9</text>
+  <text x="179.7" y="169" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">4–9</text>
   <rect x="208.79999999999998" y="161" width="9" height="9" rx="2" fill="#56D364"/>
   <text x="221.79999999999998" y="169" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">10–18</text>
   <rect x="262.29999999999995" y="161" width="9" height="9" rx="2" fill="#AFF5B4"/>
