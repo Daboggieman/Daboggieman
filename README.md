@@ -126,8 +126,8 @@ testing     Jest · go test
 
 | Right now | Reading |
 |---|---|
-| Focus | o-o · Python · pushed 2 hours ago · 102 contributions this week |
-| Last 7 days | 102 contributions |
+| Focus | Kairo · TypeScript · pushed in the last hour · 95 contributions this week |
+| Last 7 days | 95 contributions |
 
 | Language | Share | Tracked size |
 |---|---:|---:|
@@ -141,15 +141,15 @@ testing     Jest · go test
 
 | Language | Share 30 days ago | Share now | Move |
 |---|---:|---:|---:|
-| HTML | 36.1% | 32.8% | ▼ 3.3 pt |
-| Python | 33.6% | 36.3% | ▲ 2.7 pt |
-| TypeScript | 21.5% | 22.4% | ▲ 0.9 pt |
-| PowerShell | 2.9% | 2.6% | ▼ 0.3 pt |
+| Python | 33.2% | 36.3% | ▲ 3.1 pt |
+| HTML | 35.9% | 32.8% | ▼ 3.1 pt |
 | Kotlin | 0.0% | 0.3% | ▲ 0.3 pt |
+| TypeScript | 22.2% | 22.4% | ▲ 0.2 pt |
+| PowerShell | 2.8% | 2.6% | ▼ 0.2 pt |
 | Go | 2.2% | 2.0% | ▼ 0.2 pt |
 | JavaScript | 1.7% | 1.6% | ▼ 0.1 pt |
-| Shell | 1.2% | 1.2% | flat |
 | Rust | 0.0% | 0.0% | flat |
+| Shell | 1.2% | 1.2% | flat |
 | CSS | 0.5% | 0.5% | flat |
 | Batchfile | 0.1% | 0.1% | flat |
 | SCSS | 0.0% | 0.0% | flat |
@@ -161,29 +161,29 @@ testing     Jest · go test
 
 | Metric | Last 365 days | Change |
 |---|---:|---:|
-| Contributions | 2,324 | ▲ 839 in 30d |
-| Commits | 2,155 | ▲ 800 in 30d |
-| Pull requests | 120 | ▲ 36 in 30d |
+| Contributions | 2,330 | ▲ 815 in 30d |
+| Commits | 2,161 | ▲ 778 in 30d |
+| Pull requests | 120 | ▲ 35 in 30d |
 | Issues | 1 | flat over 30d |
 | Reviews | 1 | flat over 30d |
-| Current streak | 101 days | ▲ 30 in 30d |
-| Longest streak | 101 days | ▲ 30 in 30d |
+| Current streak | 102 days | ▲ 30 in 30d |
+| Longest streak | 102 days | ▲ 30 in 30d |
 | Repositories | 36 | ▲ 2 in 30d |
 | Stars earned | 13 | flat over 30d |
-| Followers | 14 | ▲ 1 in 30d |
-| Collaborative acts | 122 (5.2% of all) | ▲ 36 in 30d |
+| Followers | 14 | ▲ 2 in 30d |
+| Collaborative acts | 122 (5.2% of all) | ▲ 35 in 30d |
 
 | Calendar | Value |
 |---|---:|
 | Busiest day | 30 Oct 2026 (90 contributions) |
-| Days with nothing | 198 of 367 days |
-| Days with something | 169 |
+| Days with nothing | 198 of 368 days |
+| Days with something | 170 |
 
 | Commit rhythm | Value |
 |---|---:|
 | Busiest slot | Fri 13:00–13:59 (24 commits) |
-| Sample | 780 commits, 14 Mar 2025 to 22 Dec 2026 |
-| Weekend work | 24% of the sample |
+| Sample | 781 commits, 14 Mar 2025 to 23 Dec 2026 |
+| Weekend work | 23% of the sample |
 | Nights, 22:00–06:00 | 13% of the sample |
 | Clock | UTC — every stamp in the sample came back without an offset |
 
@@ -192,18 +192,18 @@ testing     Jest · go test
 | 2023 | 1 | 1 | Aug (1) |
 | 2024 | 0 | 0 | Jan (0) |
 | 2025 | 294 | 41 | Jun (147) |
-| **2026** | 2,324 | 169 | Oct (779) |
+| **2026** | 2,330 | 170 | Oct (779) |
 
 <sub>The account opened 12 August 2023, so anything before that is absent rather than quiet.</sub>
 
 | Building | Commits | Size | Stars | Last push | State | Access |
 |---|---:|---:|---:|---|---|---|
-| Kairo | 360 | 83.3 MB | 1 | 21 Dec 2026 | occupied | private |
-| o-o | 347 | 194.0 kB | 0 | 22 Dec 2026 | occupied | private |
+| Kairo | 360 | 83.4 MB | 1 | 23 Dec 2026 | occupied | private |
+| o-o | 351 | 207.0 kB | 0 | 23 Dec 2026 | occupied | private |
 | [projectlearn-project-based-learning](https://github.com/Daboggieman/projectlearn-project-based-learning) | 238 | 14.1 MB | 0 | 30 May 2026 | dormant | public |
 | tbot-v3 | 204 | 8.9 MB | 1 | 27 Nov 2026 | occupied | private |
-| [Daboggieman](https://github.com/Daboggieman/Daboggieman) | 169 | 7.8 MB | 0 | 22 Dec 2026 | occupied | public |
-| [markbook](https://github.com/Daboggieman/markbook) | 148 | 2.6 MB | 0 | 21 Dec 2026 | occupied | public |
+| [Daboggieman](https://github.com/Daboggieman/Daboggieman) | 170 | 7.9 MB | 0 | 23 Dec 2026 | occupied | public |
+| [markbook](https://github.com/Daboggieman/markbook) | 148 | 2.7 MB | 0 | 23 Dec 2026 | occupied | public |
 | [gsmhub](https://github.com/Daboggieman/gsmhub) | 143 | 2.4 MB | 1 | 27 Nov 2026 | occupied | public |
 | cee-tailor | 96 | 1.2 MB | 0 | 27 Nov 2026 | occupied | private |
 | [python-study](https://github.com/Daboggieman/python-study) | 82 | 648.0 kB | 5 | 6 Dec 2026 | occupied | public |
@@ -226,10 +226,10 @@ testing     Jest · go test
 | [typescript-study](https://github.com/Daboggieman/typescript-study) | 10 | 447.0 kB | 0 | 27 Sep 2026 | dormant | public |
 | outreach | 8 | 5.1 MB | 0 | 4 Aug 2026 | dormant | private |
 | [COR-BOT](https://github.com/Daboggieman/COR-BOT) | 5 | 107.0 kB | 0 | 14 Jul 2025 | dormant | public |
+| [invigilator](https://github.com/Daboggieman/invigilator) | 5 | 44.0 kB | 0 | 23 Dec 2026 | occupied | public |
 | [javascript-study](https://github.com/Daboggieman/javascript-study) | 5 | 314.0 kB | 0 | 6 Nov 2026 | dormant | public |
 | NEW-Cove | 4 | 295.0 kB | 0 | 2 Dec 2025 | dormant | private |
 | NaijaBoard | 4 | 89.0 kB | 0 | 11 Aug 2026 | dormant | private |
-| [invigilator](https://github.com/Daboggieman/invigilator) | 4 | 44.0 kB | 0 | 21 Dec 2026 | occupied | public |
 | [skills-and-mcp](https://github.com/Daboggieman/skills-and-mcp) | 3 | 63.0 kB | 0 | 18 Sep 2026 | dormant | public |
 | AIOS | 2 | 42.0 kB | 0 | 9 Jan 2026 | dormant | private |
 | [tourneylab](https://github.com/Daboggieman/tourneylab) | 1 | 31.0 kB | 0 | 3 Nov 2026 | dormant | public |
@@ -237,7 +237,7 @@ testing     Jest · go test
 
 <sub>Building height is commits on the default branch, footprint is repo size, and a lit facade means pushed within 30 days. The skyline draws the top 30; the rest are listed here. Private repositories are listed for their activity only — they are not linked, because the link would 404 for everyone but me.</sub>
 
-<sub>Generated by <code>./cmd/cards</code> on 22 December 2026. Includes 12 private repositories, counted for activity but not linked.</sub>
+<sub>Generated by <code>./cmd/cards</code> on 23 December 2026. Includes 12 private repositories, counted for activity but not linked.</sub>
 
 <!-- cards:table:end -->
 
