@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="262" viewBox="0 0 460 262" role="img" aria-labelledby="t d">
   <title id="t">Contribution activity</title>
-  <desc id="d">2,330 contributions in the last 365 days. Current streak 102 days, longest 102 days.</desc>
+  <desc id="d">2,338 contributions in the last 365 days. Current streak 103 days, longest 103 days.</desc>
   <rect x="0" y="0" width="460" height="262" rx="8" fill="#0D1117"/>
   <path d="M0 8a8 8 0 0 1 8-8h444a8 8 0 0 1 8 8v22H0Z" fill="#161B22"/>
   <line x1="0" y1="30" x2="460" y2="30" stroke="#21262D" stroke-width="1"/>
@@ -9,52 +9,52 @@
   <circle cx="48" cy="15" r="4" fill="#28C840" opacity="0.85"/>
   <text x="72" y="19.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="400" fill="#6E7681">~/activity  ·  last 365 days</text>
   <text x="18" y="54" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#6E7681">contributions</text>
-  <text x="18" y="94" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="40" font-weight="700" fill="#E6EDF3"><title>2330 contributions in the last 365 days</title>2,330</text>
-  <text x="150" y="92" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="400" fill="#8B949E">▼ 70% vs prior 30d</text>
+  <text x="18" y="94" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="40" font-weight="700" fill="#E6EDF3"><title>2338 contributions in the last 365 days</title>2,338</text>
+  <text x="150" y="92" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10.5" font-weight="400" fill="#8B949E">▼ 67% vs prior 30d</text>
   <line x1="18" y1="106" x2="442" y2="106" stroke="#21262D" stroke-width="1"/>
   <text x="18" y="124" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#6E7681">current streak</text>
-  <text x="18" y="146" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="500" fill="#E6EDF3">102d</text>
+  <text x="18" y="146" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="500" fill="#E6EDF3">103d</text>
   <text x="124" y="124" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#6E7681">longest streak</text>
-  <text x="124" y="146" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="500" fill="#E6EDF3">102d</text>
+  <text x="124" y="146" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="500" fill="#E6EDF3">103d</text>
   <text x="230" y="124" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#6E7681">commits</text>
-  <text x="230" y="146" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="500" fill="#E6EDF3">2,161</text>
-  <text x="230" y="160" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">▲ 778 in 30d</text>
+  <text x="230" y="146" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="500" fill="#E6EDF3">2,169</text>
+  <text x="230" y="160" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">▲ 786 in 31d</text>
   <text x="336" y="124" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#6E7681">stars earned</text>
   <text x="336" y="146" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="17" font-weight="500" fill="#E6EDF3">13</text>
-  <text x="336" y="160" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">flat over 30d</text>
+  <text x="336" y="160" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">flat over 31d</text>
   <text x="18" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#6E7681">last 30 days</text>
   <line x1="18" y1="232" x2="442" y2="232" stroke="#21262D" stroke-width="1"/>
-  <path d="M18 232V232A3.953488372093023 3.953488372093023 0 0 1 21.953488372093023 228.04651162790697H26.17984496124031A3.953488372093023 3.953488372093023 0 0 1 30.133333333333333 232V232Z" fill="#1A7F37"><title>Tue 24 Nov — 5 contributions</title></path>
-  <path d="M32.13333333333333 232V225.72093023255815A4 4 0 0 1 36.13333333333333 221.72093023255815H40.266666666666666A4 4 0 0 1 44.266666666666666 225.72093023255815V232Z" fill="#1A7F37"><title>Wed 25 Nov — 13 contributions</title></path>
-  <path d="M46.266666666666666 232V228.09302325581396A4 4 0 0 1 50.266666666666666 224.09302325581396H54.4A4 4 0 0 1 58.4 228.09302325581396V232Z" fill="#1A7F37"><title>Thu 26 Nov — 10 contributions</title></path>
-  <path d="M60.4 232V230.46511627906978A4 4 0 0 1 64.4 226.46511627906978H68.53333333333333A4 4 0 0 1 72.53333333333333 230.46511627906978V232Z" fill="#1A7F37"><title>Fri 27 Nov — 7 contributions</title></path>
-  <path d="M74.53333333333333 232V217.8139534883721A4 4 0 0 1 78.53333333333333 213.8139534883721H82.66666666666666A4 4 0 0 1 86.66666666666666 217.8139534883721V232Z" fill="#1A7F37"><title>Sat 28 Nov — 23 contributions</title></path>
-  <path d="M88.66666666666666 232V232A2 2 0 0 1 90.66666666666666 230H98.79999999999998A2 2 0 0 1 100.79999999999998 232V232Z" fill="#1A7F37"><title>Sun 29 Nov — 1 contribution</title></path>
-  <path d="M102.8 232V232A2.3720930232558137 2.3720930232558137 0 0 1 105.17209302325581 229.62790697674419H112.56124031007752A2.3720930232558137 2.3720930232558137 0 0 1 114.93333333333334 232V232Z" fill="#1A7F37"><title>Mon 30 Nov — 3 contributions</title></path>
-  <path d="M116.93333333333334 232V232A2 2 0 0 1 118.93333333333334 230H127.06666666666666A2 2 0 0 1 129.06666666666666 232V232Z" fill="#1A7F37"><title>Tue 1 Dec — 1 contribution</title></path>
-  <path d="M131.06666666666666 232V232A2 2 0 0 1 133.06666666666666 230H141.2A2 2 0 0 1 143.2 232V232Z" fill="#1A7F37"><title>Wed 2 Dec — 2 contributions</title></path>
-  <path d="M145.2 232V228.09302325581396A4 4 0 0 1 149.2 224.09302325581396H153.33333333333331A4 4 0 0 1 157.33333333333331 228.09302325581396V232Z" fill="#1A7F37"><title>Thu 3 Dec — 10 contributions</title></path>
-  <path d="M159.33333333333331 232V226.51162790697674A4 4 0 0 1 163.33333333333331 222.51162790697674H167.46666666666664A4 4 0 0 1 171.46666666666664 226.51162790697674V232Z" fill="#1A7F37"><title>Fri 4 Dec — 12 contributions</title></path>
-  <path d="M173.46666666666667 232V210.69767441860466A4 4 0 0 1 177.46666666666667 206.69767441860466H181.6A4 4 0 0 1 185.6 210.69767441860466V232Z" fill="#1A7F37"><title>Sat 5 Dec — 32 contributions</title></path>
-  <path d="M187.6 232V218.6046511627907A4 4 0 0 1 191.6 214.6046511627907H195.73333333333332A4 4 0 0 1 199.73333333333332 218.6046511627907V232Z" fill="#1A7F37"><title>Sun 6 Dec — 22 contributions</title></path>
-  <path d="M201.73333333333332 232V228.88372093023256A4 4 0 0 1 205.73333333333332 224.88372093023256H209.86666666666665A4 4 0 0 1 213.86666666666665 228.88372093023256V232Z" fill="#1A7F37"><title>Mon 7 Dec — 9 contributions</title></path>
-  <path d="M215.86666666666667 232V230.46511627906978A4 4 0 0 1 219.86666666666667 226.46511627906978H224A4 4 0 0 1 228 230.46511627906978V232Z" fill="#1A7F37"><title>Tue 8 Dec — 7 contributions</title></path>
-  <path d="M230 232V231.25581395348837A4 4 0 0 1 234 227.25581395348837H238.13333333333333A4 4 0 0 1 242.13333333333333 231.25581395348837V232Z" fill="#1A7F37"><title>Wed 9 Dec — 6 contributions</title></path>
-  <path d="M244.13333333333333 232V226.51162790697674A4 4 0 0 1 248.13333333333333 222.51162790697674H252.26666666666665A4 4 0 0 1 256.26666666666665 226.51162790697674V232Z" fill="#1A7F37"><title>Thu 10 Dec — 12 contributions</title></path>
-  <path d="M258.26666666666665 232V230.46511627906978A4 4 0 0 1 262.26666666666665 226.46511627906978H266.4A4 4 0 0 1 270.4 230.46511627906978V232Z" fill="#1A7F37"><title>Fri 11 Dec — 7 contributions</title></path>
-  <path d="M272.4 232V232A2 2 0 0 1 274.4 230H282.5333333333333A2 2 0 0 1 284.5333333333333 232V232Z" fill="#1A7F37"><title>Sat 12 Dec — 2 contributions</title></path>
-  <path d="M286.5333333333333 232V232A2 2 0 0 1 288.5333333333333 230H296.66666666666663A2 2 0 0 1 298.66666666666663 232V232Z" fill="#1A7F37"><title>Sun 13 Dec — 2 contributions</title></path>
-  <path d="M300.66666666666663 232V232A2 2 0 0 1 302.66666666666663 230H310.79999999999995A2 2 0 0 1 312.79999999999995 232V232Z" fill="#1A7F37"><title>Mon 14 Dec — 1 contribution</title></path>
-  <path d="M314.8 232V232A2 2 0 0 1 316.8 230H324.93333333333334A2 2 0 0 1 326.93333333333334 232V232Z" fill="#1A7F37"><title>Tue 15 Dec — 2 contributions</title></path>
-  <path d="M328.93333333333334 232V225.72093023255815A4 4 0 0 1 332.93333333333334 221.72093023255815H337.06666666666666A4 4 0 0 1 341.06666666666666 225.72093023255815V232Z" fill="#1A7F37"><title>Wed 16 Dec — 13 contributions</title></path>
-  <path d="M343.06666666666666 232V227.30232558139534A4 4 0 0 1 347.06666666666666 223.30232558139534H351.2A4 4 0 0 1 355.2 227.30232558139534V232Z" fill="#1A7F37"><title>Thu 17 Dec — 11 contributions</title></path>
-  <path d="M357.2 232V202A4 4 0 0 1 361.2 198H365.3333333333333A4 4 0 0 1 369.3333333333333 202V232Z" fill="#1A7F37"><title>Fri 18 Dec — 43 contributions</title></path>
-  <path d="M371.3333333333333 232V220.18604651162792A4 4 0 0 1 375.3333333333333 216.18604651162792H379.46666666666664A4 4 0 0 1 383.46666666666664 220.18604651162792V232Z" fill="#1A7F37"><title>Sat 19 Dec — 20 contributions</title></path>
-  <path d="M385.46666666666664 232V230.46511627906978A4 4 0 0 1 389.46666666666664 226.46511627906978H393.59999999999997A4 4 0 0 1 397.59999999999997 230.46511627906978V232Z" fill="#1A7F37"><title>Sun 20 Dec — 7 contributions</title></path>
-  <path d="M399.59999999999997 232V231.25581395348837A4 4 0 0 1 403.59999999999997 227.25581395348837H407.7333333333333A4 4 0 0 1 411.7333333333333 231.25581395348837V232Z" fill="#1A7F37"><title>Mon 21 Dec — 6 contributions</title></path>
-  <path d="M413.73333333333335 232V232A3.953488372093023 3.953488372093023 0 0 1 417.6868217054264 228.04651162790697H421.91317829457364A3.953488372093023 3.953488372093023 0 0 1 425.8666666666667 232V232Z" fill="#1A7F37"><title>Tue 22 Dec — 5 contributions</title></path>
-  <path d="M427.8666666666667 232V232A2.3720930232558137 2.3720930232558137 0 0 1 430.23875968992246 229.62790697674419H437.6279069767442A2.3720930232558137 2.3720930232558137 0 0 1 440 232V232Z" fill="#3FB950"><title>Wed 23 Dec — 3 contributions</title></path>
-  <text x="18" y="246" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">24 Nov</text>
-  <text x="442" y="246" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681" text-anchor="end">23 Dec</text>
+  <path d="M18 232V225.72093023255815A4 4 0 0 1 22 221.72093023255815H26.133333333333333A4 4 0 0 1 30.133333333333333 225.72093023255815V232Z" fill="#1A7F37"><title>Wed 25 Nov — 13 contributions</title></path>
+  <path d="M32.13333333333333 232V228.09302325581396A4 4 0 0 1 36.13333333333333 224.09302325581396H40.266666666666666A4 4 0 0 1 44.266666666666666 228.09302325581396V232Z" fill="#1A7F37"><title>Thu 26 Nov — 10 contributions</title></path>
+  <path d="M46.266666666666666 232V230.46511627906978A4 4 0 0 1 50.266666666666666 226.46511627906978H54.4A4 4 0 0 1 58.4 230.46511627906978V232Z" fill="#1A7F37"><title>Fri 27 Nov — 7 contributions</title></path>
+  <path d="M60.4 232V217.8139534883721A4 4 0 0 1 64.4 213.8139534883721H68.53333333333333A4 4 0 0 1 72.53333333333333 217.8139534883721V232Z" fill="#1A7F37"><title>Sat 28 Nov — 23 contributions</title></path>
+  <path d="M74.53333333333333 232V232A2 2 0 0 1 76.53333333333333 230H84.66666666666666A2 2 0 0 1 86.66666666666666 232V232Z" fill="#1A7F37"><title>Sun 29 Nov — 1 contribution</title></path>
+  <path d="M88.66666666666666 232V232A2.3720930232558137 2.3720930232558137 0 0 1 91.03875968992247 229.62790697674419H98.42790697674417A2.3720930232558137 2.3720930232558137 0 0 1 100.79999999999998 232V232Z" fill="#1A7F37"><title>Mon 30 Nov — 3 contributions</title></path>
+  <path d="M102.8 232V232A2 2 0 0 1 104.8 230H112.93333333333334A2 2 0 0 1 114.93333333333334 232V232Z" fill="#1A7F37"><title>Tue 1 Dec — 1 contribution</title></path>
+  <path d="M116.93333333333334 232V232A2 2 0 0 1 118.93333333333334 230H127.06666666666666A2 2 0 0 1 129.06666666666666 232V232Z" fill="#1A7F37"><title>Wed 2 Dec — 2 contributions</title></path>
+  <path d="M131.06666666666666 232V228.09302325581396A4 4 0 0 1 135.06666666666666 224.09302325581396H139.2A4 4 0 0 1 143.2 228.09302325581396V232Z" fill="#1A7F37"><title>Thu 3 Dec — 10 contributions</title></path>
+  <path d="M145.2 232V226.51162790697674A4 4 0 0 1 149.2 222.51162790697674H153.33333333333331A4 4 0 0 1 157.33333333333331 226.51162790697674V232Z" fill="#1A7F37"><title>Fri 4 Dec — 12 contributions</title></path>
+  <path d="M159.33333333333331 232V210.69767441860466A4 4 0 0 1 163.33333333333331 206.69767441860466H167.46666666666664A4 4 0 0 1 171.46666666666664 210.69767441860466V232Z" fill="#1A7F37"><title>Sat 5 Dec — 32 contributions</title></path>
+  <path d="M173.46666666666667 232V218.6046511627907A4 4 0 0 1 177.46666666666667 214.6046511627907H181.6A4 4 0 0 1 185.6 218.6046511627907V232Z" fill="#1A7F37"><title>Sun 6 Dec — 22 contributions</title></path>
+  <path d="M187.6 232V228.88372093023256A4 4 0 0 1 191.6 224.88372093023256H195.73333333333332A4 4 0 0 1 199.73333333333332 228.88372093023256V232Z" fill="#1A7F37"><title>Mon 7 Dec — 9 contributions</title></path>
+  <path d="M201.73333333333332 232V230.46511627906978A4 4 0 0 1 205.73333333333332 226.46511627906978H209.86666666666665A4 4 0 0 1 213.86666666666665 230.46511627906978V232Z" fill="#1A7F37"><title>Tue 8 Dec — 7 contributions</title></path>
+  <path d="M215.86666666666667 232V231.25581395348837A4 4 0 0 1 219.86666666666667 227.25581395348837H224A4 4 0 0 1 228 231.25581395348837V232Z" fill="#1A7F37"><title>Wed 9 Dec — 6 contributions</title></path>
+  <path d="M230 232V226.51162790697674A4 4 0 0 1 234 222.51162790697674H238.13333333333333A4 4 0 0 1 242.13333333333333 226.51162790697674V232Z" fill="#1A7F37"><title>Thu 10 Dec — 12 contributions</title></path>
+  <path d="M244.13333333333333 232V230.46511627906978A4 4 0 0 1 248.13333333333333 226.46511627906978H252.26666666666665A4 4 0 0 1 256.26666666666665 230.46511627906978V232Z" fill="#1A7F37"><title>Fri 11 Dec — 7 contributions</title></path>
+  <path d="M258.26666666666665 232V232A2 2 0 0 1 260.26666666666665 230H268.4A2 2 0 0 1 270.4 232V232Z" fill="#1A7F37"><title>Sat 12 Dec — 2 contributions</title></path>
+  <path d="M272.4 232V232A2 2 0 0 1 274.4 230H282.5333333333333A2 2 0 0 1 284.5333333333333 232V232Z" fill="#1A7F37"><title>Sun 13 Dec — 2 contributions</title></path>
+  <path d="M286.5333333333333 232V232A2 2 0 0 1 288.5333333333333 230H296.66666666666663A2 2 0 0 1 298.66666666666663 232V232Z" fill="#1A7F37"><title>Mon 14 Dec — 1 contribution</title></path>
+  <path d="M300.66666666666663 232V232A2 2 0 0 1 302.66666666666663 230H310.79999999999995A2 2 0 0 1 312.79999999999995 232V232Z" fill="#1A7F37"><title>Tue 15 Dec — 2 contributions</title></path>
+  <path d="M314.8 232V225.72093023255815A4 4 0 0 1 318.8 221.72093023255815H322.93333333333334A4 4 0 0 1 326.93333333333334 225.72093023255815V232Z" fill="#1A7F37"><title>Wed 16 Dec — 13 contributions</title></path>
+  <path d="M328.93333333333334 232V227.30232558139534A4 4 0 0 1 332.93333333333334 223.30232558139534H337.06666666666666A4 4 0 0 1 341.06666666666666 227.30232558139534V232Z" fill="#1A7F37"><title>Thu 17 Dec — 11 contributions</title></path>
+  <path d="M343.06666666666666 232V202A4 4 0 0 1 347.06666666666666 198H351.2A4 4 0 0 1 355.2 202V232Z" fill="#1A7F37"><title>Fri 18 Dec — 43 contributions</title></path>
+  <path d="M357.2 232V220.18604651162792A4 4 0 0 1 361.2 216.18604651162792H365.3333333333333A4 4 0 0 1 369.3333333333333 220.18604651162792V232Z" fill="#1A7F37"><title>Sat 19 Dec — 20 contributions</title></path>
+  <path d="M371.3333333333333 232V230.46511627906978A4 4 0 0 1 375.3333333333333 226.46511627906978H379.46666666666664A4 4 0 0 1 383.46666666666664 230.46511627906978V232Z" fill="#1A7F37"><title>Sun 20 Dec — 7 contributions</title></path>
+  <path d="M385.46666666666664 232V231.25581395348837A4 4 0 0 1 389.46666666666664 227.25581395348837H393.59999999999997A4 4 0 0 1 397.59999999999997 231.25581395348837V232Z" fill="#1A7F37"><title>Mon 21 Dec — 6 contributions</title></path>
+  <path d="M399.59999999999997 232V232A3.953488372093023 3.953488372093023 0 0 1 403.553488372093 228.04651162790697H407.77984496124026A3.953488372093023 3.953488372093023 0 0 1 411.7333333333333 232V232Z" fill="#1A7F37"><title>Tue 22 Dec — 5 contributions</title></path>
+  <path d="M413.73333333333335 232V230.46511627906978A4 4 0 0 1 417.73333333333335 226.46511627906978H421.8666666666667A4 4 0 0 1 425.8666666666667 230.46511627906978V232Z" fill="#1A7F37"><title>Wed 23 Dec — 7 contributions</title></path>
+  <path d="M427.8666666666667 232V232A3.1627906976744184 3.1627906976744184 0 0 1 431.0294573643411 228.8372093023256H436.83720930232556A3.1627906976744184 3.1627906976744184 0 0 1 440 232V232Z" fill="#3FB950"><title>Thu 24 Dec — 4 contributions</title></path>
+  <text x="18" y="246" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">25 Nov</text>
+  <text x="442" y="246" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681" text-anchor="end">24 Dec</text>
   <text x="442" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#6E7681" text-anchor="end">peak 43 contributions</text>
 </svg>
