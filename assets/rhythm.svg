@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="242" viewBox="0 0 460 242" role="img" aria-labelledby="t d">
   <title id="t">Commit rhythm</title>
-  <desc id="d">Hour of day against day of week for a sample of 786 commits, 14 Mar 2025 to 26 Dec 2026. Busiest slot is Fri at 13:00 with 26 commits. Read in UTC — every stamp in the sample came back without an offset. 23% of the sample is weekend work and 13% of it lands between 22:00 and 06:00. Shading runs in four bands by commits per slot: 1–2, 3–5, 6–8 and 9+.</desc>
+  <desc id="d">Hour of day against day of week for a sample of 786 commits, 14 Mar 2025 to 28 Dec 2026. Busiest slot is Fri at 13:00 with 27 commits. Read in UTC — every stamp in the sample came back without an offset. 25% of the sample is weekend work and 13% of it lands between 22:00 and 06:00. Shading runs in four bands by commits per slot: 1–2, 3–4, 5–8 and 9+.</desc>
   <style>
     @media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
     .rc{animation:heat 800ms ease-out}
@@ -73,8 +73,8 @@
   <rect x="124" y="54" width="14" height="14" rx="2" fill="#116329"/>
   </g>
   <g class="rc rh5">
-    <title>Mon 05:00–05:59 — 0 commits</title>
-  <rect x="140" y="54" width="14" height="14" rx="2" fill="#21262D"/>
+    <title>Mon 05:00–05:59 — 1 commit</title>
+  <rect x="140" y="54" width="14" height="14" rx="2" fill="#116329"/>
   </g>
   <g class="rc rh6">
     <title>Mon 06:00–06:59 — 0 commits</title>
@@ -98,26 +98,26 @@
   </g>
   <g class="rc rh11">
     <title>Mon 11:00–11:59 — 5 commits</title>
-  <rect x="236" y="54" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="236" y="54" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh12">
     <title>Mon 12:00–12:59 — 4 commits</title>
   <rect x="252" y="54" width="14" height="14" rx="2" fill="#2EA043"/>
   </g>
   <g class="rc rh13">
-    <title>Mon 13:00–13:59 — 8 commits</title>
-  <rect x="268" y="54" width="14" height="14" rx="2" fill="#56D364"/>
+    <title>Mon 13:00–13:59 — 9 commits</title>
+  <rect x="268" y="54" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh14">
     <title>Mon 14:00–14:59 — 8 commits</title>
   <rect x="284" y="54" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh15">
-    <title>Mon 15:00–15:59 — 12 commits</title>
+    <title>Mon 15:00–15:59 — 13 commits</title>
   <rect x="300" y="54" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh16">
-    <title>Mon 16:00–16:59 — 16 commits</title>
+    <title>Mon 16:00–16:59 — 18 commits</title>
   <rect x="316" y="54" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh17">
@@ -125,23 +125,23 @@
   <rect x="332" y="54" width="14" height="14" rx="2" fill="#21262D"/>
   </g>
   <g class="rc rh18">
-    <title>Mon 18:00–18:59 — 4 commits</title>
-  <rect x="348" y="54" width="14" height="14" rx="2" fill="#2EA043"/>
+    <title>Mon 18:00–18:59 — 5 commits</title>
+  <rect x="348" y="54" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh19">
     <title>Mon 19:00–19:59 — 3 commits</title>
   <rect x="364" y="54" width="14" height="14" rx="2" fill="#2EA043"/>
   </g>
   <g class="rc rh20">
-    <title>Mon 20:00–20:59 — 4 commits</title>
-  <rect x="380" y="54" width="14" height="14" rx="2" fill="#2EA043"/>
+    <title>Mon 20:00–20:59 — 2 commits</title>
+  <rect x="380" y="54" width="14" height="14" rx="2" fill="#116329"/>
   </g>
   <g class="rc rh21">
     <title>Mon 21:00–21:59 — 6 commits</title>
   <rect x="396" y="54" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh22">
-    <title>Mon 22:00–22:59 — 11 commits</title>
+    <title>Mon 22:00–22:59 — 10 commits</title>
   <rect x="412" y="54" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh23">
@@ -173,8 +173,8 @@
   <rect x="140" y="70" width="14" height="14" rx="2" fill="#116329"/>
   </g>
   <g class="rc rh6">
-    <title>Tue 06:00–06:59 — 1 commit</title>
-  <rect x="156" y="70" width="14" height="14" rx="2" fill="#116329"/>
+    <title>Tue 06:00–06:59 — 0 commits</title>
+  <rect x="156" y="70" width="14" height="14" rx="2" fill="#21262D"/>
   </g>
   <g class="rc rh7">
     <title>Tue 07:00–07:59 — 1 commit</title>
@@ -194,7 +194,7 @@
   </g>
   <g class="rc rh11">
     <title>Tue 11:00–11:59 — 5 commits</title>
-  <rect x="236" y="70" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="236" y="70" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh12">
     <title>Tue 12:00–12:59 — 7 commits</title>
@@ -202,11 +202,11 @@
   </g>
   <g class="rc rh13">
     <title>Tue 13:00–13:59 — 5 commits</title>
-  <rect x="268" y="70" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="268" y="70" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh14">
     <title>Tue 14:00–14:59 — 5 commits</title>
-  <rect x="284" y="70" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="284" y="70" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh15">
     <title>Tue 15:00–15:59 — 7 commits</title>
@@ -217,12 +217,12 @@
   <rect x="316" y="70" width="14" height="14" rx="2" fill="#2EA043"/>
   </g>
   <g class="rc rh17">
-    <title>Tue 17:00–17:59 — 1 commit</title>
+    <title>Tue 17:00–17:59 — 2 commits</title>
   <rect x="332" y="70" width="14" height="14" rx="2" fill="#116329"/>
   </g>
   <g class="rc rh18">
     <title>Tue 18:00–18:59 — 5 commits</title>
-  <rect x="348" y="70" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="348" y="70" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh19">
     <title>Tue 19:00–19:59 — 1 commit</title>
@@ -238,7 +238,7 @@
   </g>
   <g class="rc rh22">
     <title>Tue 22:00–22:59 — 5 commits</title>
-  <rect x="412" y="70" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="412" y="70" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh23">
     <title>Tue 23:00–23:59 — 6 commits</title>
@@ -270,7 +270,7 @@
   </g>
   <g class="rc rh6">
     <title>Wed 06:00–06:59 — 5 commits</title>
-  <rect x="156" y="86" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="156" y="86" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh7">
     <title>Wed 07:00–07:59 — 0 commits</title>
@@ -297,27 +297,27 @@
   <rect x="252" y="86" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh13">
-    <title>Wed 13:00–13:59 — 6 commits</title>
+    <title>Wed 13:00–13:59 — 8 commits</title>
   <rect x="268" y="86" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh14">
-    <title>Wed 14:00–14:59 — 15 commits</title>
+    <title>Wed 14:00–14:59 — 16 commits</title>
   <rect x="284" y="86" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh15">
-    <title>Wed 15:00–15:59 — 16 commits</title>
+    <title>Wed 15:00–15:59 — 15 commits</title>
   <rect x="300" y="86" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh16">
-    <title>Wed 16:00–16:59 — 9 commits</title>
-  <rect x="316" y="86" width="14" height="14" rx="2" fill="#AFF5B4"/>
+    <title>Wed 16:00–16:59 — 8 commits</title>
+  <rect x="316" y="86" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh17">
-    <title>Wed 17:00–17:59 — 10 commits</title>
-  <rect x="332" y="86" width="14" height="14" rx="2" fill="#AFF5B4"/>
+    <title>Wed 17:00–17:59 — 8 commits</title>
+  <rect x="332" y="86" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh18">
-    <title>Wed 18:00–18:59 — 4 commits</title>
+    <title>Wed 18:00–18:59 — 3 commits</title>
   <rect x="348" y="86" width="14" height="14" rx="2" fill="#2EA043"/>
   </g>
   <g class="rc rh19">
@@ -381,7 +381,7 @@
   <rect x="204" y="102" width="14" height="14" rx="2" fill="#21262D"/>
   </g>
   <g class="rc rh10">
-    <title>Thu 10:00–10:59 — 16 commits</title>
+    <title>Thu 10:00–10:59 — 17 commits</title>
   <rect x="220" y="102" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh11">
@@ -409,20 +409,20 @@
   <rect x="316" y="102" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh17">
-    <title>Thu 17:00–17:59 — 3 commits</title>
-  <rect x="332" y="102" width="14" height="14" rx="2" fill="#2EA043"/>
+    <title>Thu 17:00–17:59 — 2 commits</title>
+  <rect x="332" y="102" width="14" height="14" rx="2" fill="#116329"/>
   </g>
   <g class="rc rh18">
-    <title>Thu 18:00–18:59 — 5 commits</title>
+    <title>Thu 18:00–18:59 — 3 commits</title>
   <rect x="348" y="102" width="14" height="14" rx="2" fill="#2EA043"/>
   </g>
   <g class="rc rh19">
-    <title>Thu 19:00–19:59 — 5 commits</title>
+    <title>Thu 19:00–19:59 — 4 commits</title>
   <rect x="364" y="102" width="14" height="14" rx="2" fill="#2EA043"/>
   </g>
   <g class="rc rh20">
-    <title>Thu 20:00–20:59 — 3 commits</title>
-  <rect x="380" y="102" width="14" height="14" rx="2" fill="#2EA043"/>
+    <title>Thu 20:00–20:59 — 2 commits</title>
+  <rect x="380" y="102" width="14" height="14" rx="2" fill="#116329"/>
   </g>
   <g class="rc rh21">
     <title>Thu 21:00–21:59 — 2 commits</title>
@@ -481,15 +481,15 @@
   <rect x="220" y="118" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh11">
-    <title>Fri 11:00–11:59 — 14 commits</title>
+    <title>Fri 11:00–11:59 — 10 commits</title>
   <rect x="236" y="118" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh12">
-    <title>Fri 12:00–12:59 — 12 commits</title>
+    <title>Fri 12:00–12:59 — 9 commits</title>
   <rect x="252" y="118" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh13">
-    <title>Fri 13:00–13:59 — 26 commits</title>
+    <title>Fri 13:00–13:59 — 27 commits</title>
   <rect x="268" y="118" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh14">
@@ -505,7 +505,7 @@
   <rect x="316" y="118" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh17">
-    <title>Fri 17:00–17:59 — 7 commits</title>
+    <title>Fri 17:00–17:59 — 6 commits</title>
   <rect x="332" y="118" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh18">
@@ -514,7 +514,7 @@
   </g>
   <g class="rc rh19">
     <title>Fri 19:00–19:59 — 5 commits</title>
-  <rect x="364" y="118" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="364" y="118" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh20">
     <title>Fri 20:00–20:59 — 2 commits</title>
@@ -530,7 +530,7 @@
   </g>
   <g class="rc rh23">
     <title>Fri 23:00–23:59 — 5 commits</title>
-  <rect x="428" y="118" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="428" y="118" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh0">
     <title>Sat 00:00–00:59 — 0 commits</title>
@@ -569,11 +569,11 @@
   <rect x="188" y="134" width="14" height="14" rx="2" fill="#21262D"/>
   </g>
   <g class="rc rh9">
-    <title>Sat 09:00–09:59 — 3 commits</title>
+    <title>Sat 09:00–09:59 — 4 commits</title>
   <rect x="204" y="134" width="14" height="14" rx="2" fill="#2EA043"/>
   </g>
   <g class="rc rh10">
-    <title>Sat 10:00–10:59 — 10 commits</title>
+    <title>Sat 10:00–10:59 — 11 commits</title>
   <rect x="220" y="134" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh11">
@@ -581,7 +581,7 @@
   <rect x="236" y="134" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh12">
-    <title>Sat 12:00–12:59 — 7 commits</title>
+    <title>Sat 12:00–12:59 — 6 commits</title>
   <rect x="252" y="134" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh13">
@@ -597,7 +597,7 @@
   <rect x="300" y="134" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh16">
-    <title>Sat 16:00–16:59 — 14 commits</title>
+    <title>Sat 16:00–16:59 — 15 commits</title>
   <rect x="316" y="134" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh17">
@@ -634,7 +634,7 @@
   </g>
   <g class="rc rh1">
     <title>Sun 01:00–01:59 — 5 commits</title>
-  <rect x="76" y="150" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="76" y="150" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh2">
     <title>Sun 02:00–02:59 — 1 commit</title>
@@ -681,8 +681,8 @@
   <rect x="252" y="150" width="14" height="14" rx="2" fill="#2EA043"/>
   </g>
   <g class="rc rh13">
-    <title>Sun 13:00–13:59 — 8 commits</title>
-  <rect x="268" y="150" width="14" height="14" rx="2" fill="#56D364"/>
+    <title>Sun 13:00–13:59 — 10 commits</title>
+  <rect x="268" y="150" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh14">
     <title>Sun 14:00–14:59 — 7 commits</title>
@@ -693,15 +693,15 @@
   <rect x="300" y="150" width="14" height="14" rx="2" fill="#2EA043"/>
   </g>
   <g class="rc rh16">
-    <title>Sun 16:00–16:59 — 8 commits</title>
-  <rect x="316" y="150" width="14" height="14" rx="2" fill="#56D364"/>
+    <title>Sun 16:00–16:59 — 14 commits</title>
+  <rect x="316" y="150" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh17">
-    <title>Sun 17:00–17:59 — 12 commits</title>
+    <title>Sun 17:00–17:59 — 14 commits</title>
   <rect x="332" y="150" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh18">
-    <title>Sun 18:00–18:59 — 11 commits</title>
+    <title>Sun 18:00–18:59 — 9 commits</title>
   <rect x="348" y="150" width="14" height="14" rx="2" fill="#AFF5B4"/>
   </g>
   <g class="rc rh19">
@@ -710,7 +710,7 @@
   </g>
   <g class="rc rh20">
     <title>Sun 20:00–20:59 — 5 commits</title>
-  <rect x="380" y="150" width="14" height="14" rx="2" fill="#2EA043"/>
+  <rect x="380" y="150" width="14" height="14" rx="2" fill="#56D364"/>
   </g>
   <g class="rc rh21">
     <title>Sun 21:00–21:59 — 2 commits</title>
@@ -730,13 +730,13 @@
   <rect x="146.29999999999998" y="182" width="9" height="9" rx="2" fill="#116329"/>
   <text x="159.29999999999998" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">1–2</text>
   <rect x="188.39999999999998" y="182" width="9" height="9" rx="2" fill="#2EA043"/>
-  <text x="201.39999999999998" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">3–5</text>
+  <text x="201.39999999999998" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">3–4</text>
   <rect x="230.49999999999997" y="182" width="9" height="9" rx="2" fill="#56D364"/>
-  <text x="243.49999999999997" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">6–8</text>
+  <text x="243.49999999999997" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">5–8</text>
   <rect x="272.59999999999997" y="182" width="9" height="9" rx="2" fill="#AFF5B4"/>
   <text x="285.59999999999997" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">9+</text>
   <text x="442" y="190" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#6E7681" text-anchor="end">busiest Fri 13:00</text>
-  <text x="18" y="210" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">weekends 23%  ·  nights 22:00–06:00 13%  ·  786 commits</text>
-  <text x="18" y="220" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">sample: last 50 commits per repo, 14 Mar 2025 to 26 Dec 2026</text>
+  <text x="18" y="210" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">weekends 25%  ·  nights 22:00–06:00 13%  ·  786 commits</text>
+  <text x="18" y="220" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">sample: last 50 commits per repo, 14 Mar 2025 to 28 Dec 2026</text>
   <text x="18" y="231" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9" font-weight="400" fill="#6E7681">clock: UTC — every stamp in the sample came back without an offset</text>
 </svg>
