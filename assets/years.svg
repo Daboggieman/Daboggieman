@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="460" height="215" viewBox="0 0 460 215" role="img" aria-labelledby="t d">
   <title id="t">Contributions by month and year</title>
-  <desc id="d">2,764 across 5 years, one cell per month. Busiest year was 2026 with 2,467, peaking in October at 779 contributions. Shading runs in four bands by monthly count: 1–2, 3–22, 23–147 and 148+.</desc>
+  <desc id="d">2,768 across 5 years, one cell per month. Busiest year was 2026 with 2,467, peaking in October at 779 contributions. Shading runs in four bands by monthly count: 1–2, 3–22, 23–147 and 148+.</desc>
   <style>
     @media (prefers-reduced-motion: reduce){*{animation:none!important;opacity:1!important}}
     .yc{animation:yearIn 700ms ease-out}
@@ -17,7 +17,7 @@
   <circle cx="16" cy="15" r="4" fill="#FF5F57" opacity="0.85"/>
   <circle cx="32" cy="15" r="4" fill="#FEBC2E" opacity="0.85"/>
   <circle cx="48" cy="15" r="4" fill="#28C840" opacity="0.85"/>
-  <text x="72" y="19.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="400" fill="#6E7681">~/years · 2,764 over 5 years</text>
+  <text x="72" y="19.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" font-weight="400" fill="#6E7681">~/years · 2,768 over 5 years</text>
   <text x="63" y="52" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8.5" font-weight="400" fill="#6E7681" text-anchor="middle">Jan</text>
   <text x="91" y="52" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8.5" font-weight="400" fill="#6E7681" text-anchor="middle">Feb</text>
   <text x="119" y="52" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="8.5" font-weight="400" fill="#6E7681" text-anchor="middle">Mar</text>
@@ -205,10 +205,10 @@
   <text x="442" y="133.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#E6EDF3" text-anchor="end">2,467</text>
   <text x="18" y="153.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">2027</text>
   <g class="yc yr4">
-    <title>January 2027 — 2 contributions</title>
-  <rect x="50" y="141" width="26" height="18" rx="2" fill="#116329"/>
+    <title>January 2027 — 6 contributions</title>
+  <rect x="50" y="141" width="26" height="18" rx="2" fill="#2EA043"/>
   </g>
-  <text x="442" y="153.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#8B949E" text-anchor="end">2</text>
+  <text x="442" y="153.5" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" font-weight="400" fill="#8B949E" text-anchor="end">6</text>
   <text x="50" y="185" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#6E7681">per month</text>
   <rect x="111.3" y="177" width="9" height="9" rx="2" fill="#21262D"/>
   <text x="124.3" y="185" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="9.5" font-weight="400" fill="#8B949E">0</text>
